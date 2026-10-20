@@ -1,0 +1,71 @@
+{
+  "repository": "Abdulrahman3M/Universal-AI-ToolKit",
+  "commit": "162dcdcac08d36967c00a6b4cadaf3ce8bddb4f2",
+  "files": [
+    {
+      "path": "02-Skills-Personal/msg-ar/references/EXPANDED-EXAMPLES.md",
+      "sha": "41da8f332d70ff2c3cda37f89381251cd5966cb1"
+    },
+    {
+      "path": "02-Skills-Personal/msg-ar/references/MESSAGE-PLAYBOOK.md",
+      "sha": "6c98fba9f7c7c4c255199bcc7ea64a50584716c0"
+    },
+    {
+      "path": "02-Skills-Personal/msg-eg/references/EXPANDED-EXAMPLES.md",
+      "sha": "7332e82edbfb78c0f823f02560c1231b5967cf9a"
+    },
+    {
+      "path": "02-Skills-Personal/msg-eg/references/MESSAGE-PLAYBOOK.md",
+      "sha": "cf143ce6cd6a62738506ac1dbc659e09b7a0ce4b"
+    },
+    {
+      "path": "02-Skills-Personal/msg-en/references/EXPANDED-EXAMPLES.md",
+      "sha": "e60e102163f30b7cc56ad371ab76ed925acd4cab"
+    },
+    {
+      "path": "02-Skills-Personal/msg-en/references/LANGUAGE-PROFILE.md",
+      "sha": "00693872ec4c30e4a55a1444fc51cd93738d93a4"
+    },
+    {
+      "path": "02-Skills-Personal/msg-en/references/MESSAGE-PLAYBOOK.md",
+      "sha": "3f279cb5dcbb8cc7ae0e9a78da87c1329042ce6b"
+    },
+    {
+      "path": "02-Skills-Personal/msg-ru/references/EXPANDED-EXAMPLES.md",
+      "sha": "110717437bfca8d6e9b6c4ecaaff3f4b688926d3"
+    },
+    {
+      "path": "02-Skills-Personal/msg-ru/references/LANGUAGE-PROFILE.md",
+      "sha": "fb316230abce3cd26b42d1adf2fa048c3728196d"
+    },
+    {
+      "path": "02-Skills-Personal/msg-ru/references/MESSAGE-PLAYBOOK.md",
+      "sha": "699b1fd5e25d966fe6980dd1d5d7a9532641b66f"
+    },
+    {
+      "path": "02-Skills-Personal/msg-tg/references/EXPANDED-EXAMPLES.md",
+      "sha": "a0b45b407d4dd717763df3bd6be4b3b3c6f00070"
+    },
+    {
+      "path": "02-Skills-Personal/msg-tg/references/LANGUAGE-PROFILE.md",
+      "sha": "dc4e5299b495474326fa315a12181fae1999f71f"
+    },
+    {
+      "path": "02-Skills-Personal/msg-tg/references/MESSAGE-PLAYBOOK.md",
+      "sha": "1e66b7e5e3678bc43bd0e6a9bc5f14181029ab5d"
+    },
+    {
+      "path": "02-Skills-Personal/msg-uz/references/EXPANDED-EXAMPLES.md",
+      "sha": "80a734e2908ef20c1680e7e9dd3a91381872c506"
+    },
+    {
+      "path": "02-Skills-Personal/msg-uz/references/LANGUAGE-PROFILE.md",
+      "sha": "b5487bd89e5529fd390efab4a49a9c70124389b0"
+    },
+    {
+      "path": "02-Skills-Personal/msg-uz/references/MESSAGE-PLAYBOOK.md",
+      "sha": "e19e954c9b2444270f8ee7eb5fda9f5d21d76eed"
+    }
+  ],
+  "notes": "Imported reference files retain original content; they are scenario prompts, not verified worked translations. Unified session rules supersede historical conflicts. Original repository unchanged."
+}

@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "languages": [
+    "en",
+    "ar",
+    "ru",
+    "zh-CN",
+    "es",
+    "fr",
+    "pt-BR",
+    "hi",
+    "bn",
+    "id"
+  ],
+  "sections": [
+    "intro",
+    "functions",
+    "how",
+    "language",
+    "examples",
+    "install",
+    "platforms",
+    "trouble",
+    "links",
+    "notes"
+  ],
+  "functions_source": "skills/message-writer/config/functions.json",
+  "localization_source": "skills/message-writer/config/function-localizations.json"
+}

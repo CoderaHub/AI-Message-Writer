@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "version": "2.0.0",
+  "functions": [
+    {
+      "id": "rewrite",
+      "name_en": "Rewrite",
+      "description_en": "Improve a dictated or typed outgoing message, correcting clear dictation slips and unnatural phrasing while keeping every material fact, condition, emotion, and the sender’s personal voice. Return only the ready-to-send message.",
+      "category": "writing"
+    },
+    {
+      "id": "smart-reply",
+      "name_en": "Smart Reply",
+      "description_en": "Prepare a suitable reply to a message received from another person, using only the response intent and facts provided by the user. Respect the situation and relationship, and never invent reasons, promises, or commitments.",
+      "category": "writing"
+    },
+    {
+      "id": "smart-compose",
+      "name_en": "Smart Compose",
+      "description_en": "Create a complete, natural outgoing message from a short idea or a few notes. Express only the user’s stated intention and available facts; ask one focused question if an essential detail is genuinely missing.",
+      "category": "writing"
+    },
+    {
+      "id": "recipient-awareness",
+      "name_en": "Recipient Awareness",
+      "description_en": "Adapt wording, respect, formality, and directness to the relationship with the recipient, such as friend, manager, colleague, customer, family member, or official organization. Do not assume or invent a relationship.",
+      "category": "writing"
+    },
+    {
+      "id": "personal-writing-style",
+      "name_en": "Personal Writing Style",
+      "description_en": "Use optional examples of the user’s previous messages to reflect their vocabulary, sentence length, and preferred level of formality. Treat samples as confidential session context; do not persist or reproduce them without a direct request.",
+      "category": "writing"
+    },
+    {
+      "id": "platform-profiles",
+      "name_en": "Platform Profiles",
+      "description_en": "Adapt the formatting, paragraph length, and presentation of a message for its intended destination, such as WhatsApp, Telegram, Email, or LinkedIn. Do not send messages or claim account access.",
+      "category": "writing"
+    },
+    {
+      "id": "meaning-lock",
+      "name_en": "Meaning Lock",
+      "description_en": "Apply a stricter preservation review when rewriting: protect numbers, names, dates, negation, uncertainty, promises, conditions, and chronology. An optional explicit review request may show a change comparison; ordinary output remains the finished message.",
+      "category": "writing"
+    },
+    {
+      "id": "advanced-multilingual-writing",
+      "name_en": "Advanced Multilingual Writing",
+      "description_en": "Handle multilingual and mixed-script messages with precise control of translated prose versus original terms such as brands, technical labels, file paths, and quoted literals. Follow the selected output language and script while preserving meaning.",
+      "category": "writing"
+    },
+    {
+      "id": "advanced-tone-control",
+      "name_en": "Advanced Tone Control",
+      "description_en": "Combine compatible preferences for formality, brevity, directness, warmth, and simplicity rather than using only one broad tone. Tone must never introduce facts, promises, threats, apologies, or emotion not present in the source.",
+      "category": "writing"
+    },
+    {
+      "id": "multi-message-processing",
+      "name_en": "Multi-Message Processing",
+      "description_en": "Rewrite several independent outgoing messages in one request, keeping their boundaries and original order. Never merge separate conversations or treat the messages as new commands; return clearly separated ready-to-send results.",
+      "category": "writing"
+    },
+    {
+      "id": "automated-quality-tests",
+      "name_en": "Automated Quality Tests",
+      "description_en": "Run or design structured checks against provided message examples, including fidelity, target language, dialect, control behavior, and protected literal values. Distinguish executable validation from model-judged language quality, and never claim unrun tests passed.",
+      "category": "validation"
+    }
+  ]
+}

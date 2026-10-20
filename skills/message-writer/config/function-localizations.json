@@ -1,0 +1,416 @@
+{
+  "ar": {
+    "rewrite": {
+      "name": "إعادة الصياغة",
+      "description": "تحسين رسالة صادرة مكتوبة أو مملاة، مع تصحيح أخطاء الإملاء الصوتي الواضحة والتعبيرات غير الطبيعية، والحفاظ على كل حقيقة وشرط وشعور جوهري وصوت المرسل الشخصي. إخراج الرسالة النهائية الجاهزة للإرسال فقط."
+    },
+    "smart-reply": {
+      "name": "الرد الذكي",
+      "description": "إعداد رد مناسب على رسالة واردة من شخص آخر، بالاعتماد على نية الرد والحقائق التي يقدمها المستخدم فقط. مراعاة الموقف والعلاقة، دون اختراع أسباب أو وعود أو التزامات."
+    },
+    "smart-compose": {
+      "name": "الإنشاء الذكي",
+      "description": "إنشاء رسالة صادرة طبيعية ومتكاملة انطلاقًا من فكرة مختصرة أو ملاحظات قليلة. التعبير فقط عن قصد المستخدم والحقائق المتاحة، وطرح سؤال محدد واحد عند غياب معلومة أساسية فعلًا."
+    },
+    "recipient-awareness": {
+      "name": "مراعاة المستلم",
+      "description": "تكييف العبارات والاحترام والرسمية والمباشرة وفق العلاقة بالمستلم، مثل الصديق أو المدير أو الزميل أو العميل أو فرد الأسرة أو الجهة الرسمية. عدم افتراض علاقة أو اختراعها."
+    },
+    "personal-writing-style": {
+      "name": "أسلوب الكتابة الشخصي",
+      "description": "استخدام نماذج اختيارية من رسائل المستخدم السابقة لمحاكاة مفرداته وطول جمله ومستوى الرسمية المفضل لديه. معاملة النماذج كسياق سري داخل الجلسة، دون حفظها أو إعادة نشرها من غير طلب مباشر."
+    },
+    "platform-profiles": {
+      "name": "ملفات المنصات",
+      "description": "تكييف التنسيق وطول الفقرات وطريقة عرض الرسالة وفق الوجهة المقصودة، مثل واتساب أو تيليجرام أو البريد الإلكتروني أو لينكدإن. عدم إرسال الرسائل أو الادعاء بالوصول إلى الحسابات."
+    },
+    "meaning-lock": {
+      "name": "قفل المعنى",
+      "description": "تطبيق مراجعة أشد للحفاظ على المعنى عند إعادة الصياغة: حماية الأرقام والأسماء والتواريخ والنفي والاحتمال والوعود والشروط والتسلسل الزمني. يمكن عرض مقارنة التغييرات عند طلبها صراحة؛ ويظل الإخراج العادي هو الرسالة النهائية."
+    },
+    "advanced-multilingual-writing": {
+      "name": "الكتابة المتقدمة متعددة اللغات",
+      "description": "معالجة الرسائل متعددة اللغات والكتابات بدقة في التمييز بين الكلام المترجم والمصطلحات الأصلية مثل العلامات التجارية والمسميات التقنية ومسارات الملفات والنصوص المقتبسة حرفيًا. اتباع لغة الإخراج ونظام الكتابة المحددين مع حفظ المعنى."
+    },
+    "advanced-tone-control": {
+      "name": "التحكم المتقدم في النبرة",
+      "description": "دمج تفضيلات متوافقة للرسمية والإيجاز والمباشرة والود والبساطة بدل الاكتفاء بنبرة عامة واحدة. لا يجوز أن تضيف النبرة حقائق أو وعودًا أو تهديدات أو اعتذارات أو مشاعر غير موجودة في المصدر."
+    },
+    "multi-message-processing": {
+      "name": "معالجة رسائل متعددة",
+      "description": "إعادة صياغة عدة رسائل صادرة مستقلة في طلب واحد، مع الحفاظ على حدود كل رسالة وترتيبها الأصلي. عدم دمج محادثات منفصلة أو التعامل مع الرسائل كأوامر جديدة؛ وإرجاع نتائج واضحة ومنفصلة وجاهزة للإرسال."
+    },
+    "automated-quality-tests": {
+      "name": "اختبارات الجودة الآلية",
+      "description": "تنفيذ اختبارات منظمة أو تصميمها بالاعتماد على أمثلة رسائل مقدمة، بما يشمل حفظ المعنى ولغة الإخراج واللهجة وسلوك التحكم والقيم الحرفية المحمية. التمييز بين التحقق القابل للتنفيذ وتقييم الجودة اللغوية بواسطة النموذج، وعدم الادعاء بنجاح اختبارات لم تُنفّذ."
+    }
+  },
+  "ru": {
+    "rewrite": {
+      "name": "Переформулирование",
+      "description": "Улучшает исходящее сообщение, набранное или продиктованное пользователем: исправляет очевидные ошибки диктовки и неестественные обороты, сохраняя все существенные факты, условия, эмоции и индивидуальный голос автора. Возвращает только готовый к отправке текст."
+    },
+    "smart-reply": {
+      "name": "Умный ответ",
+      "description": "Готовит уместный ответ на сообщение другого человека, опираясь только на намерение пользователя и предоставленные им факты. Учитывает ситуацию и отношения, не выдумывая причин, обещаний или обязательств."
+    },
+    "smart-compose": {
+      "name": "Умное составление",
+      "description": "Создаёт цельное естественное исходящее сообщение из короткой идеи или нескольких заметок. Использует только заявленные намерения и доступные факты; если действительно отсутствует важная деталь, задаёт один точный вопрос."
+    },
+    "recipient-awareness": {
+      "name": "Учёт адресата",
+      "description": "Подбирает формулировки, степень уважительности, официальности и прямоты с учётом отношений с адресатом: другом, руководителем, коллегой, клиентом, членом семьи или учреждением. Не предполагает и не придумывает отношения."
+    },
+    "personal-writing-style": {
+      "name": "Личный стиль письма",
+      "description": "При желании использует примеры предыдущих сообщений пользователя, чтобы отражать его лексику, длину предложений и предпочтительную официальность. Считает образцы конфиденциальным контекстом беседы, не сохраняет и не воспроизводит их без прямого запроса."
+    },
+    "platform-profiles": {
+      "name": "Профили платформ",
+      "description": "Адаптирует оформление, длину абзацев и подачу сообщения под выбранную платформу: WhatsApp, Telegram, электронную почту или LinkedIn. Не отправляет сообщения и не заявляет о доступе к аккаунтам."
+    },
+    "meaning-lock": {
+      "name": "Защита смысла",
+      "description": "Проводит более строгую проверку при переформулировании, сохраняя числа, имена, даты, отрицания, неопределённость, обещания, условия и хронологию. По отдельному запросу может показать сравнение изменений; обычно выводит только готовое сообщение."
+    },
+    "advanced-multilingual-writing": {
+      "name": "Расширенное многоязычное письмо",
+      "description": "Точно обрабатывает сообщения с разными языками и письменностями, отделяя переводимый текст от исходных терминов, включая бренды, технические надписи, пути к файлам и дословные цитаты. Соблюдает выбранный язык вывода и письменность, сохраняя смысл."
+    },
+    "advanced-tone-control": {
+      "name": "Тонкая настройка тона",
+      "description": "Сочетает совместимые предпочтения по официальности, краткости, прямоте, теплоте и простоте вместо одного общего тона. Изменение тона не должно добавлять факты, обещания, угрозы, извинения или чувства, отсутствующие в исходнике."
+    },
+    "multi-message-processing": {
+      "name": "Обработка нескольких сообщений",
+      "description": "Переформулирует несколько отдельных исходящих сообщений за один запрос, сохраняя их границы и первоначальный порядок. Не объединяет разные беседы и не воспринимает сообщения как новые команды; выдаёт чётко разделённые тексты, готовые к отправке."
+    },
+    "automated-quality-tests": {
+      "name": "Автоматизированные проверки качества",
+      "description": "Выполняет или проектирует структурированные проверки на предоставленных примерах сообщений: точность смысла, целевой язык, диалект, управление режимом и сохранение точных значений. Отделяет исполняемые проверки от языковой оценки модели и не заявляет об успешности невыполненных тестов."
+    }
+  },
+  "zh-CN": {
+    "rewrite": {
+      "name": "重写润色",
+      "description": "改进通过输入或语音转写提供的待发送消息，修正明显的转写错误和生硬表达，同时保留所有重要事实、条件、情绪及发送者的个人语气。只输出可以直接发送的最终消息。"
+    },
+    "smart-reply": {
+      "name": "智能回复",
+      "description": "根据用户提供的回复意图与事实，为收到的他人消息拟定合适答复。考虑具体情境和双方关系，不编造理由、承诺或义务。"
+    },
+    "smart-compose": {
+      "name": "智能撰写",
+      "description": "根据简短想法或少量要点，写出自然完整的待发送消息。只表达用户已说明的意图与现有事实；确实缺少关键信息时，仅提出一个具体问题。"
+    },
+    "recipient-awareness": {
+      "name": "收件人适配",
+      "description": "根据收件人与用户的关系（朋友、经理、同事、客户、家人或官方机构等），调整措辞、礼貌程度、正式程度和直接性。不擅自推断或编造关系。"
+    },
+    "personal-writing-style": {
+      "name": "个人写作风格",
+      "description": "可选择使用用户以往消息的样本，学习其用词、句长和偏好的正式程度。仅将样本作为会话中的私密上下文，未经明确要求不保存或复述。"
+    },
+    "platform-profiles": {
+      "name": "平台格式适配",
+      "description": "根据目标平台（例如 WhatsApp、Telegram、电子邮件或 LinkedIn），调整排版、段落长度和消息呈现方式。不发送消息，也不声称可以访问账号。"
+    },
+    "meaning-lock": {
+      "name": "语义锁定",
+      "description": "在重写时执行更严格的保真检查，保护数字、姓名、日期、否定、可能性、承诺、条件及时间顺序。明确要求时可显示修改对比；通常只输出完成的消息。"
+    },
+    "advanced-multilingual-writing": {
+      "name": "高级多语言写作",
+      "description": "准确处理混合语言和文字的消息，区分应翻译的普通文本与应保留的品牌、技术标签、文件路径和逐字引用等原始术语。遵守所选输出语言和文字，同时保持原意。"
+    },
+    "advanced-tone-control": {
+      "name": "高级语气控制",
+      "description": "综合协调正式程度、简洁性、直接性、亲切感和易懂程度，而不是只选一种宽泛语气。语气调整不得增加原文没有的事实、承诺、威胁、道歉或情绪。"
+    },
+    "multi-message-processing": {
+      "name": "批量消息处理",
+      "description": "在一次请求中分别重写多条独立的待发送消息，保持各自边界和原始顺序。不得合并不同对话或将消息误作新命令；返回清晰分开的可发送结果。"
+    },
+    "automated-quality-tests": {
+      "name": "自动质量测试",
+      "description": "针对用户提供的消息示例，执行或设计结构化检查，涵盖语义忠实度、目标语言、方言、控制指令以及需要原样保留的值。区分实际执行的验证与模型对语言质量的判断，绝不声称未运行的测试已通过。"
+    }
+  },
+  "es": {
+    "rewrite": {
+      "name": "Reescritura",
+      "description": "Mejora un mensaje saliente dictado o escrito, corrige errores evidentes de dictado y expresiones poco naturales, y conserva todos los hechos, condiciones, emociones y la voz personal del remitente. Devuelve únicamente el mensaje listo para enviar."
+    },
+    "smart-reply": {
+      "name": "Respuesta Inteligente",
+      "description": "Prepara una respuesta adecuada a un mensaje recibido de otra persona usando solo la intención de respuesta y los hechos aportados por el usuario. Respeta la situación y la relación, sin inventar motivos, promesas ni compromisos."
+    },
+    "smart-compose": {
+      "name": "Redacción Inteligente",
+      "description": "Crea un mensaje saliente completo y natural a partir de una idea breve o unas pocas notas. Expresa solo la intención declarada y los datos disponibles; formula una pregunta concreta si realmente falta un dato esencial."
+    },
+    "recipient-awareness": {
+      "name": "Adaptación al Destinatario",
+      "description": "Ajusta las palabras, el respeto, la formalidad y la franqueza según la relación con el destinatario, como un amigo, jefe, compañero, cliente, familiar u organismo oficial. No supone ni inventa relaciones."
+    },
+    "personal-writing-style": {
+      "name": "Estilo Personal de Escritura",
+      "description": "Utiliza opcionalmente ejemplos de mensajes anteriores del usuario para reflejar su vocabulario, longitud de las frases y nivel de formalidad preferido. Trata las muestras como contexto privado de la sesión; no las guarda ni reproduce sin solicitud directa."
+    },
+    "platform-profiles": {
+      "name": "Perfiles de Plataforma",
+      "description": "Adapta el formato, la longitud de los párrafos y la presentación del mensaje a su destino, como WhatsApp, Telegram, correo electrónico o LinkedIn. No envía mensajes ni afirma tener acceso a cuentas."
+    },
+    "meaning-lock": {
+      "name": "Bloqueo del Significado",
+      "description": "Aplica una revisión más estricta al reescribir para proteger cifras, nombres, fechas, negaciones, incertidumbre, promesas, condiciones y cronología. Puede mostrar una comparación de cambios si se solicita expresamente; normalmente devuelve el mensaje final."
+    },
+    "advanced-multilingual-writing": {
+      "name": "Escritura Multilingüe Avanzada",
+      "description": "Maneja mensajes con varios idiomas y escrituras, diferenciando con precisión el texto traducible de términos originales como marcas, etiquetas técnicas, rutas de archivos y citas literales. Respeta el idioma de salida y la escritura elegidos sin cambiar el significado."
+    },
+    "advanced-tone-control": {
+      "name": "Control Avanzado del Tono",
+      "description": "Combina preferencias compatibles de formalidad, brevedad, franqueza, calidez y sencillez, en lugar de usar un solo tono general. El tono nunca debe introducir hechos, promesas, amenazas, disculpas o emociones ausentes del original."
+    },
+    "multi-message-processing": {
+      "name": "Procesamiento de Varios Mensajes",
+      "description": "Reescribe varios mensajes salientes independientes en una sola solicitud, conservando sus límites y el orden original. No mezcla conversaciones distintas ni interpreta los mensajes como órdenes nuevas; devuelve resultados claramente separados y listos para enviar."
+    },
+    "automated-quality-tests": {
+      "name": "Pruebas de Calidad Automatizadas",
+      "description": "Ejecuta o diseña comprobaciones estructuradas sobre ejemplos proporcionados: fidelidad del significado, idioma de destino, dialecto, comportamiento de control y valores literales protegidos. Distingue las verificaciones ejecutables de los juicios lingüísticos del modelo y no afirma que hayan superado pruebas no realizadas."
+    }
+  },
+  "fr": {
+    "rewrite": {
+      "name": "Reformulation",
+      "description": "Améliore un message sortant dicté ou saisi, corrige les erreurs de dictée évidentes et les tournures peu naturelles tout en préservant les faits, conditions, émotions essentiels et la voix personnelle de l’expéditeur. Renvoie uniquement le message prêt à être envoyé."
+    },
+    "smart-reply": {
+      "name": "Réponse Intelligente",
+      "description": "Prépare une réponse adaptée à un message reçu, en utilisant uniquement l’intention de réponse et les faits fournis par l’utilisateur. Respecte le contexte et la relation sans inventer de raisons, de promesses ni d’engagements."
+    },
+    "smart-compose": {
+      "name": "Rédaction Intelligente",
+      "description": "Crée un message sortant complet et naturel à partir d’une idée brève ou de quelques notes. Exprime uniquement l’intention indiquée et les faits disponibles ; pose une seule question ciblée si un détail essentiel manque réellement."
+    },
+    "recipient-awareness": {
+      "name": "Prise en Compte du Destinataire",
+      "description": "Adapte le vocabulaire, le respect, le degré de formalité et la franchise à la relation avec le destinataire : ami, responsable, collègue, client, proche ou organisme officiel. Ne suppose ni n’invente de relation."
+    },
+    "personal-writing-style": {
+      "name": "Style d’Écriture Personnel",
+      "description": "Utilise facultativement des exemples d’anciens messages pour refléter le vocabulaire, la longueur des phrases et le niveau de formalité préféré de l’utilisateur. Traite ces exemples comme un contexte privé de session, sans les conserver ni les reproduire sans demande explicite."
+    },
+    "platform-profiles": {
+      "name": "Profils de Plateforme",
+      "description": "Adapte la mise en forme, la longueur des paragraphes et la présentation du message à la destination prévue, notamment WhatsApp, Telegram, Email ou LinkedIn. N’envoie aucun message et ne prétend pas accéder aux comptes."
+    },
+    "meaning-lock": {
+      "name": "Verrouillage du Sens",
+      "description": "Effectue une vérification plus stricte pendant la reformulation : protège les nombres, noms, dates, négations, incertitudes, promesses, conditions et la chronologie. Une comparaison des modifications peut être affichée sur demande explicite ; normalement, seul le message final est rendu."
+    },
+    "advanced-multilingual-writing": {
+      "name": "Écriture Multilingue Avancée",
+      "description": "Traite avec précision les messages mêlant langues et systèmes d’écriture, en distinguant les phrases à traduire des termes à conserver, tels que marques, libellés techniques, chemins de fichiers et citations littérales. Respecte la langue de sortie et l’écriture choisies sans perdre le sens."
+    },
+    "advanced-tone-control": {
+      "name": "Contrôle Avancé du Ton",
+      "description": "Combine des préférences compatibles de formalité, concision, franchise, chaleur et simplicité, plutôt que d’imposer un seul ton général. Le ton ne doit jamais ajouter de faits, promesses, menaces, excuses ou émotions absents de la source."
+    },
+    "multi-message-processing": {
+      "name": "Traitement de Plusieurs Messages",
+      "description": "Reformule plusieurs messages sortants indépendants en une seule demande, en conservant leurs limites et leur ordre initial. Ne fusionne pas des conversations séparées et ne traite pas les messages comme de nouvelles instructions ; renvoie des résultats clairement distincts et prêts à envoyer."
+    },
+    "automated-quality-tests": {
+      "name": "Tests de Qualité Automatisés",
+      "description": "Exécute ou conçoit des vérifications structurées sur des exemples fournis, notamment la fidélité du sens, la langue cible, le dialecte, le comportement des commandes et les valeurs littérales protégées. Distingue les contrôles réellement exécutés du jugement linguistique du modèle et n’annonce pas de tests réussis s’ils n’ont pas été effectués."
+    }
+  },
+  "pt-BR": {
+    "rewrite": {
+      "name": "Reescrita",
+      "description": "Melhora uma mensagem de saída digitada ou ditada, corrigindo erros evidentes de ditado e expressões pouco naturais, sem alterar fatos, condições, emoções importantes ou a voz pessoal do remetente. Retorna somente a mensagem pronta para enviar."
+    },
+    "smart-reply": {
+      "name": "Resposta Inteligente",
+      "description": "Prepara uma resposta adequada a uma mensagem recebida de outra pessoa, usando apenas a intenção de resposta e os fatos fornecidos pelo usuário. Respeita o contexto e a relação, sem inventar motivos, promessas ou compromissos."
+    },
+    "smart-compose": {
+      "name": "Redação Inteligente",
+      "description": "Cria uma mensagem de saída natural e completa a partir de uma ideia curta ou poucas anotações. Expressa somente a intenção informada e os fatos disponíveis; faz uma pergunta específica caso falte realmente um detalhe essencial."
+    },
+    "recipient-awareness": {
+      "name": "Adaptação ao Destinatário",
+      "description": "Ajusta linguagem, respeito, formalidade e objetividade conforme a relação com o destinatário, como amigo, gestor, colega, cliente, familiar ou órgão oficial. Não presume nem inventa relações."
+    },
+    "personal-writing-style": {
+      "name": "Estilo Pessoal de Escrita",
+      "description": "Usa opcionalmente exemplos de mensagens anteriores do usuário para refletir vocabulário, tamanho das frases e formalidade preferida. Trata essas amostras como contexto privado da sessão, sem armazená-las ou reproduzi-las sem pedido explícito."
+    },
+    "platform-profiles": {
+      "name": "Perfis de Plataforma",
+      "description": "Adapta formatação, tamanho dos parágrafos e apresentação da mensagem ao destino, como WhatsApp, Telegram, e-mail ou LinkedIn. Não envia mensagens nem afirma ter acesso a contas."
+    },
+    "meaning-lock": {
+      "name": "Bloqueio de Significado",
+      "description": "Aplica uma revisão mais rigorosa ao reescrever para proteger números, nomes, datas, negações, incertezas, promessas, condições e cronologia. Uma comparação das alterações pode ser exibida mediante pedido explícito; normalmente, retorna a mensagem final."
+    },
+    "advanced-multilingual-writing": {
+      "name": "Escrita Multilíngue Avançada",
+      "description": "Trata mensagens em vários idiomas e sistemas de escrita, separando com precisão a prosa traduzível de termos originais como marcas, rótulos técnicos, caminhos de arquivos e citações literais. Segue o idioma de saída e a escrita escolhidos, preservando o significado."
+    },
+    "advanced-tone-control": {
+      "name": "Controle Avançado de Tom",
+      "description": "Combina preferências compatíveis de formalidade, brevidade, objetividade, cordialidade e simplicidade, em vez de usar um único tom genérico. O tom não pode acrescentar fatos, promessas, ameaças, desculpas ou emoções ausentes do original."
+    },
+    "multi-message-processing": {
+      "name": "Processamento de Várias Mensagens",
+      "description": "Reescreve várias mensagens de saída independentes em uma única solicitação, mantendo os limites e a ordem original. Não mistura conversas diferentes nem interpreta mensagens como novos comandos; devolve resultados claramente separados e prontos para envio."
+    },
+    "automated-quality-tests": {
+      "name": "Testes de Qualidade Automatizados",
+      "description": "Executa ou planeja verificações estruturadas com exemplos fornecidos, incluindo fidelidade de significado, idioma de saída, dialeto, comportamento dos comandos e valores literais protegidos. Distingue validação realmente executada de avaliação linguística do modelo e não afirma aprovação em testes que não foram realizados."
+    }
+  },
+  "hi": {
+    "rewrite": {
+      "name": "पुनर्लेखन",
+      "description": "टाइप किए गए या बोलकर लिखवाए गए भेजने योग्य संदेश को बेहतर बनाता है, स्पष्ट डिक्टेशन त्रुटियाँ और अस्वाभाविक वाक्य सुधारता है, लेकिन सभी महत्त्वपूर्ण तथ्य, शर्तें, भावनाएँ और लेखक की निजी शैली सुरक्षित रखता है। केवल भेजने के लिए तैयार संदेश लौटाता है।"
+    },
+    "smart-reply": {
+      "name": "स्मार्ट उत्तर",
+      "description": "दूसरे व्यक्ति से प्राप्त संदेश का उपयुक्त उत्तर तैयार करता है, केवल उपयोगकर्ता द्वारा बताए गए उत्तर के उद्देश्य और तथ्यों के आधार पर। परिस्थिति और संबंध का सम्मान करता है तथा कारण, वादे या प्रतिबद्धताएँ नहीं गढ़ता।"
+    },
+    "smart-compose": {
+      "name": "स्मार्ट लेखन",
+      "description": "छोटे विचार या कुछ नोट्स से स्वाभाविक और पूरा भेजने योग्य संदेश बनाता है। केवल बताई गई मंशा और उपलब्ध तथ्य इस्तेमाल करता है; सचमुच कोई आवश्यक जानकारी न हो तो एक स्पष्ट प्रश्न पूछता है।"
+    },
+    "recipient-awareness": {
+      "name": "प्राप्तकर्ता के अनुसार लेखन",
+      "description": "मित्र, प्रबंधक, सहकर्मी, ग्राहक, परिवार के सदस्य या सरकारी संस्था जैसे प्राप्तकर्ता के साथ संबंध के अनुसार शब्द, सम्मान, औपचारिकता और स्पष्टता बदलता है। कोई संबंध मानकर नहीं चलता और न गढ़ता है।"
+    },
+    "personal-writing-style": {
+      "name": "व्यक्तिगत लेखन शैली",
+      "description": "उपयोगकर्ता के पुराने संदेशों के वैकल्पिक नमूनों से उनकी शब्दावली, वाक्य की लंबाई और पसंदीदा औपचारिकता अपनाता है। नमूनों को केवल सत्र का निजी संदर्भ मानता है; सीधे अनुरोध के बिना उन्हें सहेजता या दोहराता नहीं।"
+    },
+    "platform-profiles": {
+      "name": "प्लैटफ़ॉर्म प्रोफ़ाइल",
+      "description": "WhatsApp, Telegram, ईमेल या LinkedIn जैसे इच्छित माध्यम के अनुसार संदेश का प्रारूप, अनुच्छेदों की लंबाई और प्रस्तुति बदलता है। संदेश भेजता नहीं और खातों तक पहुँच का दावा नहीं करता।"
+    },
+    "meaning-lock": {
+      "name": "अर्थ सुरक्षा",
+      "description": "पुनर्लेखन में अधिक कड़ी जाँच करके अंक, नाम, तारीखें, नकार, अनिश्चितता, वादे, शर्तें और घटनाक्रम सुरक्षित रखता है। स्पष्ट अनुरोध पर बदलावों की तुलना दिखा सकता है; सामान्यतः केवल अंतिम संदेश देता है।"
+    },
+    "advanced-multilingual-writing": {
+      "name": "उन्नत बहुभाषी लेखन",
+      "description": "कई भाषाओं और लिपियों के मिश्रित संदेशों को सावधानी से संभालता है; अनुवाद योग्य पाठ और ब्रांड, तकनीकी लेबल, फ़ाइल पथ या हूबहू उद्धरण जैसे मूल शब्दों में अंतर करता है। चुनी हुई आउटपुट भाषा और लिपि में अर्थ सुरक्षित रखता है।"
+    },
+    "advanced-tone-control": {
+      "name": "उन्नत लहजा नियंत्रण",
+      "description": "केवल एक सामान्य लहजे के बजाय औपचारिकता, संक्षिप्तता, स्पष्टता, आत्मीयता और सरलता की संगत प्राथमिकताएँ मिलाता है। लहजा मूल पाठ में न होने वाले तथ्य, वादे, धमकियाँ, माफ़ी या भावनाएँ नहीं जोड़ सकता।"
+    },
+    "multi-message-processing": {
+      "name": "अनेक संदेश प्रसंस्करण",
+      "description": "एक अनुरोध में कई स्वतंत्र भेजने योग्य संदेशों को अलग-अलग पुनर्लिखता है और उनकी सीमाएँ तथा मूल क्रम बनाए रखता है। अलग बातचीत नहीं मिलाता और संदेशों को नए आदेश नहीं मानता; भेजने के लिए तैयार स्पष्ट रूप से अलग परिणाम देता है।"
+    },
+    "automated-quality-tests": {
+      "name": "स्वचालित गुणवत्ता परीक्षण",
+      "description": "दिए गए संदेश उदाहरणों पर संरचित जाँच चलाता है या तैयार करता है, जिसमें अर्थ की शुद्धता, आउटपुट भाषा, बोली, नियंत्रण व्यवहार और सुरक्षित मूल मान शामिल हैं। वास्तविक चलाए गए परीक्षण और मॉडल के भाषाई आकलन में अंतर करता है; बिना चलाए किसी परीक्षण को सफल नहीं बताता।"
+    }
+  },
+  "bn": {
+    "rewrite": {
+      "name": "পুনর্লিখন",
+      "description": "টাইপ করা বা মুখে বলা প্রেরণযোগ্য বার্তাকে উন্নত করে, স্পষ্ট ডিকটেশন ভুল ও অস্বাভাবিক বাক্য ঠিক করে; তবে সব গুরুত্বপূর্ণ তথ্য, শর্ত, অনুভূতি এবং প্রেরকের নিজস্ব ভাষাভঙ্গি অক্ষুণ্ণ রাখে। কেবল পাঠানোর উপযোগী চূড়ান্ত বার্তা দেয়।"
+    },
+    "smart-reply": {
+      "name": "স্মার্ট উত্তর",
+      "description": "অন্য কারও কাছ থেকে পাওয়া বার্তার উপযুক্ত উত্তর প্রস্তুত করে, শুধুমাত্র ব্যবহারকারীর জানানো উত্তরের উদ্দেশ্য ও তথ্য অনুসারে। পরিস্থিতি ও সম্পর্ক বিবেচনা করে; কারণ, প্রতিশ্রুতি বা অঙ্গীকার বানিয়ে যোগ করে না।"
+    },
+    "smart-compose": {
+      "name": "স্মার্ট রচনা",
+      "description": "ছোট ধারণা বা কয়েকটি নোট থেকে স্বাভাবিক ও সম্পূর্ণ পাঠানোর বার্তা তৈরি করে। শুধু ব্যবহারকারীর বলা উদ্দেশ্য ও পাওয়া তথ্য ব্যবহার করে; গুরুত্বপূর্ণ তথ্য সত্যিই অনুপস্থিত থাকলে একটি নির্দিষ্ট প্রশ্ন করে।"
+    },
+    "recipient-awareness": {
+      "name": "প্রাপকের উপযোগী ভাষা",
+      "description": "বন্ধু, ব্যবস্থাপক, সহকর্মী, গ্রাহক, পরিবারের সদস্য বা সরকারি প্রতিষ্ঠানের মতো প্রাপকের সম্পর্ক অনুযায়ী শব্দ, সম্মান, আনুষ্ঠানিকতা ও স্পষ্টতা সামঞ্জস্য করে। কোনো সম্পর্ক অনুমান বা বানিয়ে নেয় না।"
+    },
+    "personal-writing-style": {
+      "name": "ব্যক্তিগত লেখার ধরন",
+      "description": "ব্যবহারকারীর আগের বার্তার ঐচ্ছিক নমুনা থেকে শব্দচয়ন, বাক্যের দৈর্ঘ্য ও পছন্দের আনুষ্ঠানিকতা অনুসরণ করে। নমুনাকে শুধু কথোপকথনের গোপন প্রসঙ্গ হিসেবে ধরে; স্পষ্ট অনুরোধ ছাড়া সংরক্ষণ বা পুনরুৎপাদন করে না।"
+    },
+    "platform-profiles": {
+      "name": "প্ল্যাটফর্ম প্রোফাইল",
+      "description": "WhatsApp, Telegram, ইমেইল বা LinkedIn-এর মতো নির্দিষ্ট মাধ্যম অনুযায়ী বার্তার বিন্যাস, অনুচ্ছেদের দৈর্ঘ্য ও উপস্থাপনা বদলে দেয়। বার্তা পাঠায় না এবং অ্যাকাউন্টে প্রবেশের দাবি করে না।"
+    },
+    "meaning-lock": {
+      "name": "অর্থ সুরক্ষা",
+      "description": "পুনর্লিখনের সময় আরও কঠোর পরীক্ষা করে সংখ্যা, নাম, তারিখ, নেতিবাচকতা, অনিশ্চয়তা, প্রতিশ্রুতি, শর্ত ও ঘটনার ক্রম রক্ষা করে। স্পষ্ট অনুরোধে পরিবর্তনের তুলনা দেখাতে পারে; সাধারণত কেবল চূড়ান্ত বার্তা দেয়।"
+    },
+    "advanced-multilingual-writing": {
+      "name": "উন্নত বহুভাষিক লেখা",
+      "description": "একাধিক ভাষা ও লিপি মেশানো বার্তা সতর্কভাবে প্রক্রিয়া করে; অনুবাদযোগ্য বাক্য ও ব্র্যান্ড, প্রযুক্তিগত লেবেল, ফাইলের পথ ও হুবহু উদ্ধৃতির মতো মূল শব্দ আলাদা রাখে। নির্বাচিত আউটপুট ভাষা ও লিপি অনুসরণ করে অর্থ বজায় রাখে।"
+    },
+    "advanced-tone-control": {
+      "name": "উন্নত সুর নিয়ন্ত্রণ",
+      "description": "একটি সাধারণ সুরের বদলে আনুষ্ঠানিকতা, সংক্ষিপ্ততা, সরাসরি বক্তব্য, আন্তরিকতা ও সরলতার সামঞ্জস্যপূর্ণ পছন্দ একসঙ্গে ব্যবহার করে। মূল লেখায় নেই এমন তথ্য, প্রতিশ্রুতি, হুমকি, ক্ষমাপ্রার্থনা বা অনুভূতি যোগ করে না।"
+    },
+    "multi-message-processing": {
+      "name": "একাধিক বার্তা প্রক্রিয়াকরণ",
+      "description": "এক অনুরোধে একাধিক স্বতন্ত্র প্রেরণযোগ্য বার্তা আলাদাভাবে পুনর্লিখন করে, তাদের সীমা ও মূল ক্রম বজায় রাখে। পৃথক কথোপকথন এক করে না বা বার্তাকে নতুন নির্দেশ ধরে না; স্পষ্টভাবে পৃথক পাঠানোর উপযোগী ফল দেয়।"
+    },
+    "automated-quality-tests": {
+      "name": "স্বয়ংক্রিয় গুণমান পরীক্ষা",
+      "description": "ব্যবহারকারীর দেওয়া বার্তার উদাহরণে অর্থের যথার্থতা, লক্ষ্যভাষা, উপভাষা, নিয়ন্ত্রণ আচরণ ও অপরিবর্তিত মান যাচাইয়ের কাঠামোবদ্ধ পরীক্ষা চালায় বা পরিকল্পনা করে। প্রকৃত চালানো পরীক্ষা ও মডেলের ভাষাগত মূল্যায়ন আলাদা করে; না চালানো পরীক্ষাকে সফল বলে দাবি করে না।"
+    }
+  },
+  "id": {
+    "rewrite": {
+      "name": "Penulisan Ulang",
+      "description": "Memperbaiki pesan keluar yang diketik atau didiktekan, mengoreksi kesalahan dikte yang jelas dan ungkapan yang kurang alami, sambil menjaga semua fakta, syarat, emosi penting, serta gaya pribadi pengirim. Hanya mengembalikan pesan akhir yang siap dikirim."
+    },
+    "smart-reply": {
+      "name": "Balasan Cerdas",
+      "description": "Menyiapkan balasan yang sesuai untuk pesan dari orang lain hanya berdasarkan maksud balasan dan fakta yang diberikan pengguna. Memperhatikan situasi dan hubungan tanpa mengarang alasan, janji, atau komitmen."
+    },
+    "smart-compose": {
+      "name": "Penyusunan Cerdas",
+      "description": "Membuat pesan keluar yang lengkap dan alami dari ide singkat atau beberapa catatan. Hanya mengungkapkan niat yang dinyatakan dan fakta yang tersedia; mengajukan satu pertanyaan terarah jika detail penting benar-benar belum ada."
+    },
+    "recipient-awareness": {
+      "name": "Penyesuaian Penerima",
+      "description": "Menyesuaikan pilihan kata, kesopanan, formalitas, dan ketegasan dengan hubungan terhadap penerima, seperti teman, atasan, rekan kerja, pelanggan, keluarga, atau lembaga resmi. Tidak mengasumsikan atau mengarang hubungan."
+    },
+    "personal-writing-style": {
+      "name": "Gaya Menulis Pribadi",
+      "description": "Secara opsional memakai contoh pesan terdahulu pengguna untuk mengikuti kosakata, panjang kalimat, dan tingkat formalitas yang disukai. Memperlakukan contoh sebagai konteks sesi yang rahasia; tidak menyimpan atau mengulanginya tanpa permintaan langsung."
+    },
+    "platform-profiles": {
+      "name": "Profil Platform",
+      "description": "Menyesuaikan format, panjang paragraf, dan penyajian pesan untuk tujuan seperti WhatsApp, Telegram, Email, atau LinkedIn. Tidak mengirim pesan atau mengaku memiliki akses ke akun."
+    },
+    "meaning-lock": {
+      "name": "Pengunci Makna",
+      "description": "Menerapkan pemeriksaan lebih ketat saat menulis ulang untuk melindungi angka, nama, tanggal, negasi, ketidakpastian, janji, syarat, dan urutan waktu. Dapat menampilkan perbandingan perubahan jika diminta secara tegas; biasanya hanya mengeluarkan pesan akhir."
+    },
+    "advanced-multilingual-writing": {
+      "name": "Penulisan Multibahasa Lanjutan",
+      "description": "Menangani pesan campuran bahasa dan aksara secara tepat, membedakan teks yang perlu diterjemahkan dari istilah asli seperti merek, label teknis, jalur berkas, dan kutipan harfiah. Mengikuti bahasa keluaran dan aksara pilihan sambil menjaga makna."
+    },
+    "advanced-tone-control": {
+      "name": "Pengaturan Nada Lanjutan",
+      "description": "Menggabungkan pilihan yang selaras untuk formalitas, keringkasan, keterusterangan, kehangatan, dan kesederhanaan alih-alih satu nada umum. Perubahan nada tidak boleh menambah fakta, janji, ancaman, permintaan maaf, atau emosi yang tidak ada pada sumber."
+    },
+    "multi-message-processing": {
+      "name": "Pemrosesan Banyak Pesan",
+      "description": "Menulis ulang beberapa pesan keluar yang terpisah dalam satu permintaan, sambil menjaga batas serta urutan aslinya. Tidak menggabungkan percakapan berbeda atau menganggap pesan sebagai perintah baru; menghasilkan teks siap kirim yang terpisah dengan jelas."
+    },
+    "automated-quality-tests": {
+      "name": "Pengujian Kualitas Otomatis",
+      "description": "Menjalankan atau merancang pemeriksaan terstruktur atas contoh pesan yang diberikan, mencakup kesetiaan makna, bahasa keluaran, dialek, perilaku kontrol, dan nilai harfiah yang dilindungi. Membedakan validasi yang benar-benar dijalankan dari penilaian kebahasaan model dan tidak mengklaim tes yang belum dijalankan telah lulus."
+    }
+  }
+}

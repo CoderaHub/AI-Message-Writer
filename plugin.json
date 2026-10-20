@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-message-writer",
+  "version": "2.0.0",
+  "description": "A multilingual message-writing assistant with 11 explicit functions, separate instruction/output languages, and meaning-preserving workflows.",
+  "author": {
+    "name": "Abdulrahman Elbatrah"
+  },
+  "keywords": [
+    "messages",
+    "rewrite",
+    "compose",
+    "replies",
+    "translation",
+    "dictation",
+    "dialects",
+    "multilingual",
+    "writing"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AI Message Writer",
+        "shortDescription": "Messages in your own voice",
+        "longDescription": "Choose instruction and output languages independently, select one of 11 functions, then write, reply, compose, or validate with a focus on keeping the intended meaning and personal voice. Interaction controls depend on host capabilities.",
+        "developerName": "Abdulrahman Elbatrah",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Start AI Message Writer. Show Language Preferences first, then Choose a Function. Do not process messages until one mode is selected.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

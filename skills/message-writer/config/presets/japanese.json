@@ -1,0 +1,9 @@
+{
+  "target_language": "Japanese",
+  "target_dialect": "standard",
+  "target_script": "Japanese",
+  "source_hint": "auto",
+  "tone": "natural",
+  "length": "preserve",
+  "formatting": "plain"
+}

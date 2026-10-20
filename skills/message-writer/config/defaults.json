@@ -1,0 +1,9 @@
+{
+  "target_language": "",
+  "target_dialect": "standard",
+  "target_script": "default",
+  "source_hint": "auto",
+  "tone": "natural",
+  "length": "preserve",
+  "formatting": "plain"
+}

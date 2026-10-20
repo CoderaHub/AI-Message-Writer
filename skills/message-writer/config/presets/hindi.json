@@ -1,0 +1,9 @@
+{
+  "target_language": "Hindi",
+  "target_dialect": "standard",
+  "target_script": "Devanagari",
+  "source_hint": "auto",
+  "tone": "natural",
+  "length": "preserve",
+  "formatting": "plain"
+}

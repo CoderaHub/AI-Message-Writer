@@ -1,0 +1,9 @@
+{
+  "target_language": "Urdu",
+  "target_dialect": "standard",
+  "target_script": "Urdu",
+  "source_hint": "auto",
+  "tone": "natural",
+  "length": "preserve",
+  "formatting": "plain"
+}

@@ -1,0 +1,9 @@
+{
+  "target_language": "Persian",
+  "target_dialect": "Iranian",
+  "target_script": "Persian",
+  "source_hint": "auto",
+  "tone": "natural",
+  "length": "preserve",
+  "formatting": "plain"
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Message Writer"
+  short_description: "Natural multilingual messages"
+  default_prompt: "Set my output language and dialect, then rewrite my outgoing messages without answering them."
+policy:
+  allow_implicit_invocation: false

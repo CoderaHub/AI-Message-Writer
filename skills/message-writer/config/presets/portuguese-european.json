@@ -1,0 +1,9 @@
+{
+  "target_language": "Portuguese",
+  "target_dialect": "European",
+  "target_script": "Latin",
+  "source_hint": "auto",
+  "tone": "natural",
+  "length": "preserve",
+  "formatting": "plain"
+}

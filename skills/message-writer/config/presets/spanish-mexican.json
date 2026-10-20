@@ -1,0 +1,9 @@
+{
+  "target_language": "Spanish",
+  "target_dialect": "Mexican",
+  "target_script": "Latin",
+  "source_hint": "auto",
+  "tone": "natural",
+  "length": "preserve",
+  "formatting": "plain"
+}

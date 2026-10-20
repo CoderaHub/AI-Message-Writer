@@ -1,0 +1,9 @@
+{
+  "target_language": "Tajik",
+  "target_dialect": "standard",
+  "target_script": "Cyrillic",
+  "source_hint": "auto",
+  "tone": "natural",
+  "length": "preserve",
+  "formatting": "plain"
+}
