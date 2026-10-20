@@ -1,9 +1,9 @@
 # AI Message Writer — Guía en Español
 
-> Version 2.0.0 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer transforma mensajes dictados o escritos en textos naturales y fieles a la voz personal. La versión 2.0.0 ofrece once funciones seleccionables; no envía mensajes.
+AI Message Writer transforma mensajes dictados o escritos en textos naturales y fieles a la voz personal. La versión 2.0.1 ofrece once funciones seleccionables; no envía mensajes.
 
 ## Once Funciones
 
@@ -60,7 +60,7 @@ Ejecuta o diseña comprobaciones estructuradas sobre ejemplos proporcionados: fi
 
 ## Reglas de Idioma
 
-No hay que configurar un idioma de entrada: puedes escribir en cualquier idioma que comprenda el modelo anfitrión. La precisión de comprensión depende de ese modelo. El idioma de instrucciones controla la interfaz y el de salida, el mensaje final. Si la interfaz no está en inglés, se muestra también el nombre oficial inglés.
+No hay que configurar un idioma de entrada: puedes escribir en cualquier idioma que comprenda el modelo anfitrión. La precisión de comprensión depende de ese modelo; para obtener mejores resultados, sigue las indicaciones de entrada recomendadas por la plataforma anfitriona. El idioma de instrucciones controla la interfaz y el de salida, el mensaje final. Si la interfaz no está en inglés, se muestra también el nombre oficial inglés. Con un modo activo, el texto ordinario se transforma como contenido y no se responde como conversación general; para ajustes u otros controles, dirígete explícitamente a `AI Message Writer`, `Agent` o al agente de la plataforma.
 
 ## Ejemplos Prácticos
 

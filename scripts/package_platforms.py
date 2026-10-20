@@ -8,7 +8,7 @@ from validate_package import validate, ROOT
 from check_docs import check
 
 VERSION=(ROOT/'VERSION').read_text(encoding='utf8').strip()
-TARGET=ROOT.parent/'dist'
+TARGET=ROOT/'dist'
 BASE_SKILL=ROOT/'skills/message-writer'
 EXCLUDE={'__pycache__','.pytest_cache','.git','.venv','node_modules','dist'}
 
@@ -56,7 +56,7 @@ def build(platform):
         assert len([x for x in names if x.endswith('/SKILL.md')])==1,name
         assert all(not x.startswith('/') and '..' not in Path(x).parts and '\\' not in x for x in names)
         sk=[x for x in names if x.endswith('/SKILL.md')][0]
-        assert b'version' in z.read(sk).lower() or b'v2.0.0' in z.read(sk),sk
+        assert b'version' in z.read(sk).lower() or f'v{VERSION}'.encode() in z.read(sk),sk
         if platform=='ChatGPT':
             data=json.loads(z.read('ai-message-writer/plugin.json'))
             assert data['version']==VERSION

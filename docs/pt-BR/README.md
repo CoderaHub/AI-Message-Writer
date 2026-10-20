@@ -1,9 +1,9 @@
 # AI Message Writer — Guia em Português
 
-> Version 2.0.0 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer torna mensagens digitadas ou ditadas mais naturais sem perder o significado e a voz pessoal. A versão 2.0.0 tem onze funções selecionáveis; não envia mensagens.
+AI Message Writer torna mensagens digitadas ou ditadas mais naturais sem perder o significado e a voz pessoal. A versão 2.0.1 tem onze funções selecionáveis; não envia mensagens.
 
 ## Onze Funções
 
@@ -60,7 +60,7 @@ Executa ou planeja verificações estruturadas com exemplos fornecidos, incluind
 
 ## Regras de Idiomas
 
-Não é necessário configurar a língua de entrada: use qualquer idioma que o modelo hospedeiro entenda. A qualidade de compreensão depende desse modelo. A língua de instruções define a interface; a de saída define o texto final. Em interfaces não inglesas, mantém-se o nome oficial em inglês com tradução.
+Não é necessário configurar a língua de entrada: use qualquer idioma que o modelo hospedeiro entenda. A qualidade de compreensão depende desse modelo; para melhores resultados, siga as orientações de entrada recomendadas pela plataforma hospedeira. A língua de instruções define a interface; a de saída define o texto final. Em interfaces não inglesas, mantém-se o nome oficial em inglês com tradução. Com um modo ativo, texto comum é transformado como conteúdo, não respondido como conversa geral; para configurações ou outros controles, dirija-se explicitamente a `AI Message Writer`, `Agent` ou ao agente da plataforma.
 
 ## Exemplos Práticos
 

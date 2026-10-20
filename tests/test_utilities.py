@@ -37,7 +37,7 @@ class Utilities(unittest.TestCase):
     def test_cli_settings(self):
         r=subprocess.run([sys.executable,str(S/'scripts/settings.py'),'--preset','arabic-egyptian'],capture_output=True,text=True);self.assertEqual(r.returncode,0);self.assertEqual(json.loads(r.stdout)['target_dialect'],'Egyptian')
     def test_cli_literature_exit(self):
-        with tempfile.TemporaryDirectory() as d:
+        with tempfile.TemporaryDirectory(dir=ROOT) as d:
             p=Path(d)
             for f,t in [('s.txt','950 AED'),('o.txt','900 AED'),('l.json','["950"]')]: (p/f).write_text(t)
             r=subprocess.run([sys.executable,str(S/'scripts/literals.py'),'--source',str(p/'s.txt'),'--output',str(p/'o.txt'),'--literals',str(p/'l.json')],capture_output=True,text=True)

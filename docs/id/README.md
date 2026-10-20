@@ -1,9 +1,9 @@
 # AI Message Writer — Panduan Bahasa Indonesia
 
-> Version 2.0.0 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer membantu memperhalus pesan yang diketik atau didiktekan sambil menjaga makna serta gaya pribadi. Versi 2.0.0 memiliki sebelas fungsi yang dipilih secara eksplisit; alat ini tidak mengirim pesan.
+AI Message Writer membantu memperhalus pesan yang diketik atau didiktekan sambil menjaga makna serta gaya pribadi. Versi 2.0.1 memiliki sebelas fungsi yang dipilih secara eksplisit; alat ini tidak mengirim pesan.
 
 ## Sebelas Fungsi
 
@@ -60,7 +60,7 @@ Menjalankan atau merancang pemeriksaan terstruktur atas contoh pesan yang diberi
 
 ## Aturan Bahasa
 
-Bahasa masukan tidak perlu ditentukan: tulis dalam bahasa apa pun yang dapat dipahami model AI host. Ketepatan pemahaman bergantung pada model tersebut. Bahasa instruksi mengatur tampilan dan bantuan; bahasa keluaran mengatur pesan akhir. Jika instruksi bukan bahasa Inggris, nama Inggris resmi tetap ditampilkan bersama terjemahannya.
+Bahasa masukan tidak perlu ditentukan: tulis dalam bahasa apa pun yang dapat dipahami model AI host. Ketepatan pemahaman bergantung pada model tersebut; untuk hasil terbaik, ikuti panduan masukan yang direkomendasikan oleh platform host. Bahasa instruksi mengatur tampilan dan bantuan; bahasa keluaran mengatur pesan akhir. Jika instruksi bukan bahasa Inggris, nama Inggris resmi tetap ditampilkan bersama terjemahannya. Saat mode aktif, teks biasa diubah sebagai muatan, bukan dijawab sebagai percakapan umum; untuk pengaturan atau kontrol lain, sapa secara langsung `AI Message Writer`, `Agent`, atau agen platform.
 
 ## Contoh Praktis
 

@@ -1,9 +1,9 @@
 # AI Message Writer — English Guide
 
-> Version 2.0.0 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer helps you rewrite dictated or typed messages naturally while preserving meaning and personal voice. Version 2.0.0 offers eleven explicitly selected functions for composing, replying, adapting and evaluating messages. It does not send them.
+AI Message Writer helps you rewrite dictated or typed messages naturally while preserving meaning and personal voice. Version 2.0.1 offers eleven explicitly selected functions for composing, replying, adapting and evaluating messages. It does not send them.
 
 ## Eleven Functions
 
@@ -60,7 +60,7 @@ Run or design structured checks against provided message examples, including fid
 
 ## Language Rules
 
-Instruction Language controls onboarding, function labels/descriptions, help and settings. Output Language controls ready-to-send messages. Input language is not configured: you may send text in any language the host model understands. Comprehension quality depends on the host AI model, not solely on the skill. A non-English instruction language displays each official English mode name followed by its localized name.
+Instruction Language controls onboarding, function labels/descriptions, help and settings. Output Language controls ready-to-send messages. Input language is not configured: you may send text in any language the host model understands. Comprehension quality depends on the host AI model, not solely on the skill; for the best results, follow your host platform's recommended input guidance. A non-English instruction language displays each official English mode name followed by its localized name. While a mode is active, ordinary text is transformed as payload, not answered as general chat; address `AI Message Writer`, `Agent`, or the host agent by name for settings and other controls.
 
 ## Practical Examples
 

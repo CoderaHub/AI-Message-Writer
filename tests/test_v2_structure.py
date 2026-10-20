@@ -33,6 +33,8 @@ class ModeAndLanguageRules(unittest.TestCase):
         for item in ['instruction_language','output_language','Language Preferences','Choose a Function','Active Writing Mode','11','config/functions.json']:
             self.assertIn(item,s)
         self.assertIn('not a question to answer',s)
+        self.assertIn('Agent',s)
+        self.assertIn('recommended input guidance',s)
         self.assertIn('English Name - Translated Name',(R/'skills/message-writer/references/ui-and-localization.md').read_text())
 
     def test_four_mandatory_language_examples(self):
@@ -55,9 +57,11 @@ class ModeAndLanguageRules(unittest.TestCase):
     def test_version_synced(self):
         v=(R/'VERSION').read_text().strip()
         m=json.loads((R/'plugin.json').read_text())
-        self.assertEqual('2.0.0',v)
+        self.assertEqual('2.0.1',v)
         self.assertEqual(v,m['version'])
+        self.assertEqual('https://github.com/Abdulrahman3M/AI-Message-Writer',m['homepage'])
         self.assertIn('v'+v,(R/'README.md').read_text())
+        self.assertIn('<h1 align="center">AI Message Writer v'+v+'</h1>',(R/'README.md').read_text())
 
     def test_official_image(self):
         self.assertTrue((R/'assets/official-project-image.png').is_file())

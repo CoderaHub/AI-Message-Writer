@@ -1,9 +1,9 @@
 # AI Message Writer — Guide Français
 
-> Version 2.0.0 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer rend les messages dictés ou saisis plus naturels tout en préservant le sens et la voix personnelle. La version 2.0.0 propose onze fonctions au choix ; elle n’envoie aucun message.
+AI Message Writer rend les messages dictés ou saisis plus naturels tout en préservant le sens et la voix personnelle. La version 2.0.1 propose onze fonctions au choix ; elle n’envoie aucun message.
 
 ## Onze Fonctions
 
@@ -60,7 +60,7 @@ Exécute ou conçoit des vérifications structurées sur des exemples fournis, n
 
 ## Règles Linguistiques
 
-Aucun réglage de langue d’entrée n’est exigé : saisissez toute langue comprise par le modèle hôte. Sa qualité de compréhension dépend de ce modèle. La langue d’instruction gouverne l’interface ; la langue de sortie gouverne le texte final. Le nom anglais officiel s’affiche aussi lorsque l’interface n’est pas en anglais.
+Aucun réglage de langue d’entrée n’est exigé : saisissez toute langue comprise par le modèle hôte. Sa qualité de compréhension dépend de ce modèle ; pour de meilleurs résultats, suivez les recommandations de saisie de la plateforme hôte. La langue d’instruction gouverne l’interface ; la langue de sortie gouverne le texte final. Le nom anglais officiel s’affiche aussi lorsque l’interface n’est pas en anglais. En mode actif, le texte ordinaire est transformé comme contenu et ne reçoit pas une réponse de conversation générale ; pour les réglages ou autres commandes, adressez-vous explicitement à `AI Message Writer`, `Agent` ou à l’agent de la plateforme.
 
 ## Exemples Pratiques
 

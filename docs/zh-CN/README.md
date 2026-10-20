@@ -1,9 +1,9 @@
 # AI Message Writer — 中文使用指南
 
-> Version 2.0.0 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer 可将输入或语音转写的消息润色成自然语言，同时尽量保持原意和个人风格。2.0.0 版包含十一项可明确选择的功能；本工具不代替用户发送消息。
+AI Message Writer 可将输入或语音转写的消息润色成自然语言，同时尽量保持原意和个人风格。2.0.1 版包含十一项可明确选择的功能；本工具不代替用户发送消息。
 
 ## 十一项功能
 
@@ -60,7 +60,7 @@ AI Message Writer 可将输入或语音转写的消息润色成自然语言，�
 
 ## 语言规则
 
-输入语言无需设置：可以使用宿主 AI 模型能够理解的任意语言。Instruction Language 控制菜单和帮助，Output Language 控制最终消息语言；理解准确度取决于宿主模型。非英语界面将同时显示固定的英文功能名和翻译名。
+输入语言无需设置：可以使用宿主 AI 模型能够理解的任意语言。Instruction Language 控制菜单和帮助，Output Language 控制最终消息语言；理解准确度取决于宿主模型。为取得更佳结果，请遵循宿主平台推荐的输入指引。非英语界面将同时显示固定的英文功能名和翻译名。模式启用后，普通文本会作为待处理内容，而不会被当作一般聊天问题回答；如需设置或其他控制，请明确称呼 `AI Message Writer`、`Agent` 或平台代理。
 
 ## 实际示例
 

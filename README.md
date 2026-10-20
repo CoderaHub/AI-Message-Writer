@@ -2,10 +2,10 @@
   <img src="assets/official-project-image.png" alt="AI Message Writer official Aurora Dialogue artwork" width="100%" />
 </p>
 
-# AI Message Writer — v2.0.0
+<h1 align="center">AI Message Writer v2.0.1</h1>
 
 <p align="center">
-  <a href="VERSION"><img alt="Version" src="https://img.shields.io/badge/version-2.0.0-007acc" /></a>
+  <a href="VERSION"><img alt="Version" src="https://img.shields.io/badge/version-2.0.1-007acc" /></a>
   <a href="CHANGELOG.md"><img alt="Changelog" src="https://img.shields.io/badge/changelog-available-blue" /></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-All%20Rights%20Reserved-orange" /></a>
   <a href="docs/en/README.md"><img alt="Documentation" src="https://img.shields.io/badge/docs-10%20languages-0c9" /></a>
@@ -37,11 +37,13 @@ For **complete, unchanged-length descriptions** used in function selection, see 
 
 ## How It Works
 
-1. **Language Preferences** — Set **Instruction Language** for menus, descriptions and guidance, and independently set **Output Language** for the final outgoing messages. Both suggest English initially. You do **not** set the input language.
+1. **Language Preferences** — This is always the first prompt after activation. Set **Instruction Language** for menus, descriptions and guidance, and independently set **Output Language** for the final outgoing messages. Both suggest English initially. You do **not** set the input language.
 2. **Choose a Function** — Review the full descriptions of all **11** functions; choose exactly one. In any non-English instruction language, the official English function name appears alongside its translated name.
 3. **Active Writing Mode** — Provide the appropriate text or notes. The selected mode remains active within the available conversation context until explicitly changed. Ordinary incoming content is processed, **not answered as a question**, except when a direct, unambiguous agent command changes settings.
 
-**Input Language Flexibility:** You can write or dictate in any language understood by the host AI model. Comprehension accuracy depends on the host model's capabilities, not on AI Message Writer alone. Voice transcription depends on the host and is not part of this package.
+**Input Language Flexibility:** You can write or dictate in any language understood by the host AI model. Comprehension accuracy depends on the host model's capabilities, not on AI Message Writer alone. For the best results, follow your host platform's recommended input guidance. Voice transcription depends on the host and is not part of this package.
+
+**Direct Agent Control:** While a writing mode is active, ordinary text is payload to transform—not a general question for the agent to answer. To change settings, show help, pause, or otherwise control the assistant, directly address `AI Message Writer`, `Agent`, or the host agent by name and give a clear instruction, for example: `Agent, change Output Language to Arabic.`
 
 ## Installation
 
@@ -49,21 +51,21 @@ Choose the matching distribution archive from [GitHub Releases](https://github.c
 
 ### ChatGPT (Plugin)
 
-1. Download the `AI-Message-Writer-ChatGPT-v2.0.0.zip` release asset when available.
+1. Download the `AI-Message-Writer-ChatGPT-v2.0.1.zip` release asset when available.
 2. In a **compatible** ChatGPT Plugins installation/upload flow, select that ZIP. Plugin upload and native interactive UI availability depend on the account, host and client; attaching a ZIP in a regular conversation does not install a plugin.
 3. Activate **AI Message Writer** in a conversation and choose the two languages, then one function.
 4. For updates, install the new version using your available plugin management flow. Existing sessions may need to be restarted for changed instructions.
 
 ### Claude Code (Workspace Skill)
 
-1. Download `AI-Message-Writer-Claude-Code-v2.0.0.zip` and extract it **into your project root**.
+1. Download `AI-Message-Writer-Claude-Code-v2.0.1.zip` and extract it **into your project root**.
 2. Confirm `.claude/skills/message-writer/SKILL.md` exists with its supporting references and configuration.
 3. Launch Claude Code in that project, then explicitly invoke `/message-writer` when supported by your installation. Follow Language Preferences → Choose a Function.
 4. To update, back up customizations and replace the installed skill directory with files from the newer ZIP.
 
 ### Google Antigravity (Workspace Skill)
 
-1. Download `AI-Message-Writer-Antigravity-v2.0.0.zip` and extract it **into your workspace root**.
+1. Download `AI-Message-Writer-Antigravity-v2.0.1.zip` and extract it **into your workspace root**.
 2. Confirm `.agents/skills/message-writer/SKILL.md` is present with the supporting files.
 3. Open Antigravity for that workspace and invoke `/message-writer` when supported. Follow the same three-stage flow.
 4. To update, replace the installed skill directory after backing up local customizations.

@@ -2,6 +2,7 @@
 from pathlib import Path
 import json,sys,re
 ROOT=Path(__file__).resolve().parents[1]
+VERSION=(ROOT/'VERSION').read_text(encoding='utf-8').strip()
 FUNCTIONS=json.loads((ROOT/'skills/message-writer/config/functions.json').read_text())['functions']
 L=json.loads((ROOT/'skills/message-writer/config/function-localizations.json').read_text())
 LANGUAGES=['en','ar','ru','zh-CN','es','fr','pt-BR','hi','bn','id']
@@ -10,7 +11,7 @@ def check():
   p=ROOT/'docs'/language/'README.md'
   assert p.is_file(),p
   content=p.read_text(encoding='utf-8')
-  assert '2.0.0' in content and content.count('### ')>=14,language
+  assert VERSION in content and content.count('### ')>=14,language
   for function in FUNCTIONS:
    if language=='en':
     assert '### '+function['name_en']+'\n' in content,(language,function['id'])

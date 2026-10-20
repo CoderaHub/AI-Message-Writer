@@ -2,6 +2,16 @@
 
 All changes in this repository are tracked by [Semantic Versioning](https://semver.org/).
 
+## [2.0.1] — 2026-10-20
+
+### Changed
+- Made Language Preferences explicitly the first post-activation prompt and added the host-platform input-guidance note alongside the any-language input note.
+- Clarified direct agent control: settings and other assistant actions require an explicit address to AI Message Writer, Agent, or the host agent; ordinary active-mode payload is transformed rather than answered as general chat.
+- Centered the root project title in the `AI Message Writer v2.0.1` format and set the plugin homepage to the repository’s GitHub page.
+
+### Packaging
+- Rebuilt the versioned platform distribution archives locally. No GitHub Release was created or published.
+
 ## [2.0.0] — 2026-10-20
 
 ### Added
