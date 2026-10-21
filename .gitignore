@@ -3,3 +3,5 @@ __pycache__/
 .venv/
 dist/
 private/
+Implementation-Report-*.md
+RELEASE-NOTES-*.md

@@ -8,7 +8,7 @@
 - Skill instructions request Intelligent UI only where the host offers native controls. Never promise or imitate native interfaces that are unavailable; always maintain a staged text alternative.
 
 ## Eight mandatory release/maintenance gates
-1. **Version synchronization:** Bump SemVer for every releasable change. Update `VERSION`, `plugin.json`, SKILL title, README, CHANGELOG, all docs' version display, install package names, and release notes consistently. Never label a local archive a published release.
+1. **Version synchronization:** Bump SemVer for every releasable change. Update `VERSION`, `plugin.json`, SKILL title, README, CHANGELOG, all docs' version display, install package names, and public release description consistently. Never label a local archive a published release. Personal Markdown reports and release-note working files are excluded from publication; summarize only public-facing product information in the GitHub Release description when needed.
 2. **Documentation parity:** Any shared functional, technical, install or behavioral change must update `README.md` (English root) and corresponding material in all ten `docs/{en,ar,ru,zh-CN,es,fr,pt-BR,hi,bn,id}/README.md`. A language-local typo alone may be corrected locally.
 3. **English canonical baseline:** English is the reference language for functional content. If a translated guide introduces a meaningful feature or change, first update the English canonical description, then align all other languages. Require human/native-language review for quality claims.
 4. **Package synchronization:** Rebuild all impacted platform-specific ZIPs after changing any skill/prompt/config/reference. Never claim one ZIP installs identically on ChatGPT, Claude Code, Gemini web chat, and Antigravity.
@@ -19,6 +19,7 @@
 
 ## Security and publication
 - Keep exactly one principal skill and preserve original reference samples unless consciously deprecated. Never commit secrets, tokens, authentication cookies, personal conversations, or test captures with private data.
+- **Owner-only working documents:** `Implementation-Report-*.md` and `RELEASE-NOTES-*.md` are private working documents for the owner. Keep them local only: never commit or push them to GitHub, include them in updated/published project files or package archives, attach them to a Release, or copy their owner-specific content into public release materials. `.gitignore` excludes these patterns to prevent accidental publication. This does not prohibit a separately written, concise public product summary when the owner requests a Release.
 - Keep the owner's original All Rights Reserved license unless the owner explicitly approves a change; public GitHub visibility does not by itself mean open-source licensing.
 - Do not auto-change the private/public repository visibility. Publish only after source, docs, packages and verification checks pass and an actual release can be created and verified.
 - On GitHub release, attach only distribution ZIPs and checksums, not local caches, source ZIP uploads, test temp files or credentials.
