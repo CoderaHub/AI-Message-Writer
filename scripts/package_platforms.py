@@ -61,6 +61,7 @@ def build(platform):
             data=json.loads(z.read('ai-message-writer/plugin.json'))
             assert data['version']==VERSION
             assert data['name']=='ai-message-writer'
+            assert data['extensions']['com.openai']['interface']['websiteURL']=='https://github.com/Abdulrahman3M/AI-Message-Writer'
             assert 'ai-message-writer/assets/icon.svg' in names
         if platform=='Claude-Code':assert sk=='.claude/skills/message-writer/SKILL.md'
         if platform=='Antigravity':assert sk=='.agents/skills/message-writer/SKILL.md'

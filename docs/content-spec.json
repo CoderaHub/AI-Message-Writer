@@ -1,5 +1,5 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "languages": [
     "en",
     "ar",
@@ -19,6 +19,7 @@
     "language",
     "examples",
     "install",
+    "local_package_build",
     "platforms",
     "trouble",
     "links",

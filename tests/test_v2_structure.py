@@ -57,9 +57,14 @@ class ModeAndLanguageRules(unittest.TestCase):
     def test_version_synced(self):
         v=(R/'VERSION').read_text().strip()
         m=json.loads((R/'plugin.json').read_text())
-        self.assertEqual('2.0.1',v)
+        self.assertEqual('2.0.2',v)
         self.assertEqual(v,m['version'])
         self.assertEqual('https://github.com/Abdulrahman3M/AI-Message-Writer',m['homepage'])
+        self.assertEqual(m['homepage'],m['repository'])
+        self.assertEqual(m['homepage'],m['extensions']['com.openai']['interface']['websiteURL'])
+        self.assertIn('PowerShell', (R/'README.md').read_text())
+        self.assertTrue((R/'docs/packaging-and-installation.md').is_file())
+        self.assertTrue((R/'docs/ar/packaging-and-installation.md').is_file())
         self.assertIn('v'+v,(R/'README.md').read_text())
         self.assertIn('<h1 align="center">AI Message Writer v'+v+'</h1>',(R/'README.md').read_text())
 

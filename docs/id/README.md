@@ -1,9 +1,9 @@
 # AI Message Writer — Panduan Bahasa Indonesia
 
-> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.2 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer membantu memperhalus pesan yang diketik atau didiktekan sambil menjaga makna serta gaya pribadi. Versi 2.0.1 memiliki sebelas fungsi yang dipilih secara eksplisit; alat ini tidak mengirim pesan.
+AI Message Writer membantu memperhalus pesan yang diketik atau didiktekan sambil menjaga makna serta gaya pribadi. Versi 2.0.2 memiliki sebelas fungsi yang dipilih secara eksplisit; alat ini tidak mengirim pesan.
 
 ## Sebelas Fungsi
 
@@ -94,6 +94,8 @@ Jika menu tidak muncul, panggil AI Message Writer lalu minta Language Preference
 ## Versi dan Pembaruan
 
 Lihat Releases untuk paket dan perubahan yang benar-benar diterbitkan. ZIP lokal tidak sama dengan rilis GitHub. Periksa pesan penting sebelum mengirim.
+
+Untuk membuat ZIP setiap platform melalui PowerShell dari salinan lokal Windows, lihat [panduan lengkap pengemasan dan pemasangan](../packaging-and-installation.md).
 
 ## Catatan Penting
 

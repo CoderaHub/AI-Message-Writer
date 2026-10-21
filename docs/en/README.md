@@ -1,9 +1,9 @@
 # AI Message Writer — English Guide
 
-> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.2 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer helps you rewrite dictated or typed messages naturally while preserving meaning and personal voice. Version 2.0.1 offers eleven explicitly selected functions for composing, replying, adapting and evaluating messages. It does not send them.
+AI Message Writer helps you rewrite dictated or typed messages naturally while preserving meaning and personal voice. Version 2.0.2 offers eleven explicitly selected functions for composing, replying, adapting and evaluating messages. It does not send them.
 
 ## Eleven Functions
 
@@ -94,6 +94,8 @@ If the mode menu is missing, explicitly invoke AI Message Writer and ask to show
 ## Versions and Updates
 
 Check the repository Releases page for published assets, release notes, and upgrades. Local ZIP builds are not proof of a published GitHub Release. Review important messages, especially legal, medical or financial communication, before sending.
+
+To build the platform ZIPs from a local Windows copy using PowerShell, follow the [detailed packaging and installation guide](../packaging-and-installation.md).
 
 ## Important Notes
 

@@ -2,6 +2,21 @@
 
 All changes in this repository are tracked by [Semantic Versioning](https://semver.org/).
 
+## [2.0.2] — 2026-10-21
+
+### Added
+- Added detailed English and Arabic PowerShell guides for building, inspecting, installing, and publishing the platform-specific packages.
+- Added a concise local PowerShell package-build section to the root README and linked the detailed guide from all ten localized guides.
+- Added the official GitHub repository URL to the ChatGPT plugin interface `websiteURL` metadata so compatible Plugins clients can show the Website link.
+- Added a release-notes document with the feature summary, assets, compatibility limits, and verification scope.
+
+### Fixed
+- Updated the GitHub Actions artifact paths to match the package builder's project-local `dist/` output.
+- Added validation for the homepage, repository, and plugin-interface website URL synchronization.
+
+### Release
+- Patch release 2.0.2 packages the existing eleven-function workflow. Local tests and structural checks are recorded in the release notes; no live client installation or linguistic certification is claimed.
+
 ## [2.0.1] — 2026-10-20
 
 ### Changed

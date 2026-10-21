@@ -1,9 +1,9 @@
 # AI Message Writer — 中文使用指南
 
-> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.2 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer 可将输入或语音转写的消息润色成自然语言，同时尽量保持原意和个人风格。2.0.1 版包含十一项可明确选择的功能；本工具不代替用户发送消息。
+AI Message Writer 可将输入或语音转写的消息润色成自然语言，同时尽量保持原意和个人风格。2.0.2 版包含十一项可明确选择的功能；本工具不代替用户发送消息。
 
 ## 十一项功能
 
@@ -94,6 +94,8 @@ Antigravity：将技能解压到工作区的 `.agents/skills/message-writer/` �
 ## 版本与更新
 
 请在仓库 Releases 页面查看实际发布的安装包、更新和说明。创建本地 ZIP 不代表已经发布。重要或敏感消息发送前请自行检查。
+
+如需在 Windows 本地副本中通过 PowerShell 构建平台 ZIP 并安装，请参阅[详细打包与安装指南](../packaging-and-installation.md)。
 
 ## 重要说明
 

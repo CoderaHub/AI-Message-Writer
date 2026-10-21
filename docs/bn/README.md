@@ -1,9 +1,9 @@
 # AI Message Writer — বাংলা নির্দেশিকা
 
-> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.2 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer টাইপ করা বা মুখে বলা বার্তাকে আরও স্বাভাবিকভাবে সাজাতে সাহায্য করে এবং অর্থ ও ব্যক্তিগত ভঙ্গি ধরে রাখার চেষ্টা করে। 2.0.1 সংস্করণে এগারোটি নির্বাচনযোগ্য কাজ আছে; এটি বার্তা পাঠায় না।
+AI Message Writer টাইপ করা বা মুখে বলা বার্তাকে আরও স্বাভাবিকভাবে সাজাতে সাহায্য করে এবং অর্থ ও ব্যক্তিগত ভঙ্গি ধরে রাখার চেষ্টা করে। 2.0.2 সংস্করণে এগারোটি নির্বাচনযোগ্য কাজ আছে; এটি বার্তা পাঠায় না।
 
 ## এগারোটি কাজ
 
@@ -94,6 +94,8 @@ Antigravity: ফাইল `.agents/skills/message-writer/` ফোল্ডার
 ## সংস্করণ ও আপডেট
 
 সত্যিকার প্রকাশিত ফাইল ও পরিবর্তনের জন্য Releases দেখুন। স্থানীয় ZIP GitHub রিলিজ নয়। গুরুত্বপূর্ণ বার্তা পাঠানোর আগে পর্যালোচনা করুন।
+
+Windows-এর স্থানীয় প্রকল্প থেকে PowerShell ব্যবহার করে প্ল্যাটফর্ম ZIP তৈরির জন্য [বিস্তারিত প্যাকেজিং ও ইনস্টলেশন নির্দেশিকা](../packaging-and-installation.md) দেখুন।
 
 ## গুরুত্বপূর্ণ তথ্য
 

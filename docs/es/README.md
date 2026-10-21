@@ -1,9 +1,9 @@
 # AI Message Writer — Guía en Español
 
-> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.2 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer transforma mensajes dictados o escritos en textos naturales y fieles a la voz personal. La versión 2.0.1 ofrece once funciones seleccionables; no envía mensajes.
+AI Message Writer transforma mensajes dictados o escritos en textos naturales y fieles a la voz personal. La versión 2.0.2 ofrece once funciones seleccionables; no envía mensajes.
 
 ## Once Funciones
 
@@ -94,6 +94,8 @@ Si no aparece el menú, invoca AI Message Writer y pide Language Preferences. Ca
 ## Versiones y Actualizaciones
 
 Consulta Releases para descargas y cambios realmente publicados. Un ZIP local no equivale a un lanzamiento de GitHub. Revisa los mensajes importantes antes de enviarlos.
+
+Para crear los ZIP de cada plataforma desde una copia local de Windows mediante PowerShell, consulta la [guía detallada de empaquetado e instalación](../packaging-and-installation.md).
 
 ## Avisos Importantes
 

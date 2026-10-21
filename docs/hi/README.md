@@ -1,9 +1,9 @@
 # AI Message Writer — हिंदी मार्गदर्शिका
 
-> Version 2.0.1 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.2 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer टाइप किए गए या बोलकर लिखवाए संदेशों को अधिक स्वाभाविक बनाता है और उनका अर्थ तथा व्यक्तिगत शैली बनाए रखने का प्रयास करता है। संस्करण 2.0.1 में ग्यारह चयन योग्य कार्य हैं; यह संदेश नहीं भेजता।
+AI Message Writer टाइप किए गए या बोलकर लिखवाए संदेशों को अधिक स्वाभाविक बनाता है और उनका अर्थ तथा व्यक्तिगत शैली बनाए रखने का प्रयास करता है। संस्करण 2.0.2 में ग्यारह चयन योग्य कार्य हैं; यह संदेश नहीं भेजता।
 
 ## ग्यारह कार्य
 
@@ -94,6 +94,8 @@ Antigravity: फ़ाइलें `.agents/skills/message-writer/` में �
 ## संस्करण और अपडेट
 
 वास्तविक प्रकाशित फ़ाइलों और अपडेट के लिए Releases देखें। स्थानीय ZIP अपने आप GitHub रिलीज़ नहीं बनता। महत्त्वपूर्ण संदेश भेजने से पहले जाँचें।
+
+Windows की स्थानीय परियोजना प्रति से PowerShell द्वारा प्लेटफ़ॉर्म ZIP बनाने के लिए [विस्तृत पैकेजिंग और इंस्टॉलेशन मार्गदर्शिका](../packaging-and-installation.md) देखें।
 
 ## महत्त्वपूर्ण बातें
 

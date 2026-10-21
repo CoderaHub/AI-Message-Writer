@@ -7,6 +7,9 @@ def validate(root=ROOT):
     m=json.loads((root/'plugin.json').read_text());assert (root/'VERSION').read_text().strip()==m['version'];assert m['$schema']=='https://agent-plugins.org/schemas/1.0.0/plugin.schema.json'
     assert re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',m['name']);assert re.fullmatch(r'\d+\.\d+\.\d+',m['version'])
     i=m['extensions']['com.openai']['interface'];assert 0<len(i['shortDescription'])<=30
+    official_site='https://github.com/Abdulrahman3M/AI-Message-Writer'
+    assert m['repository']==m['homepage']==i['websiteURL']==official_site
+    assert i['websiteURL'].startswith('https://')
     for k in ['logo','composerIcon']: assert (root/i[k]).is_file()
     registry=json.loads((root/'skills/message-writer/config/functions.json').read_text());assert registry['version']==m['version'] and len(registry['functions'])==11
     assert len({f['name_en'] for f in registry['functions']})==11
