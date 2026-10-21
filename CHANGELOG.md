@@ -2,13 +2,22 @@
 
 All changes in this repository are tracked by [Semantic Versioning](https://semver.org/).
 
+## [2.0.3] — 2026-10-21
+
+### Changed
+- Replaced the plugin listing and composer icon with the owner-selected square PNG artwork.
+- Added the same icon to the skill's OpenAI interface metadata so compatible OpenAI agent surfaces can display it.
+- Updated ChatGPT plugin packaging and validation to include and verify both icon references and the packaged PNG asset.
+
+### Packaging
+- Rebuilt local ChatGPT, Claude Code, and Antigravity archives with the updated skill metadata. No GitHub Release was created or published.
+
 ## [2.0.2] — 2026-10-21
 
 ### Added
 - Added detailed English and Arabic PowerShell guides for building, inspecting, installing, and publishing the platform-specific packages.
 - Added a concise local PowerShell package-build section to the root README and linked the detailed guide from all ten localized guides.
 - Added the official GitHub repository URL to the ChatGPT plugin interface `websiteURL` metadata so compatible Plugins clients can show the Website link.
-- Added a release-notes document with the feature summary, assets, compatibility limits, and verification scope.
 
 ### Fixed
 - Updated the GitHub Actions artifact paths to match the package builder's project-local `dist/` output.

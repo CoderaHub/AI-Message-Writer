@@ -1,9 +1,11 @@
 # AI Message Writer — Panduan Bahasa Indonesia
 
-> Version 2.0.2 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.3 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer membantu memperhalus pesan yang diketik atau didiktekan sambil menjaga makna serta gaya pribadi. Versi 2.0.2 memiliki sebelas fungsi yang dipilih secara eksplisit; alat ini tidak mengirim pesan.
+AI Message Writer membantu memperhalus pesan yang diketik atau didiktekan sambil menjaga makna serta gaya pribadi. Versi 2.0.3 memiliki sebelas fungsi yang dipilih secara eksplisit; alat ini tidak mengirim pesan.
+
+Ikon persegi yang dipilih disertakan untuk antarmuka plugin dan skill OpenAI yang kompatibel. Platform agen lain menentukan sendiri apakah halaman skill mereka menampilkan ikon khusus.
 
 ## Sebelas Fungsi
 

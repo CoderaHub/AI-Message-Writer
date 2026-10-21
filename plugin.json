@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-message-writer",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "homepage": "https://github.com/Abdulrahman3M/AI-Message-Writer",
   "repository": "https://github.com/Abdulrahman3M/AI-Message-Writer",
   "description": "A multilingual message-writing assistant with 11 explicit functions, separate instruction/output languages, and meaning-preserving workflows.",
@@ -30,8 +30,8 @@
         "capabilities": [],
         "websiteURL": "https://github.com/Abdulrahman3M/AI-Message-Writer",
         "defaultPrompt": "Start AI Message Writer. First ask for Instruction Language and Output Language, show the input-language and platform-guidance notes, then show Choose a Function. Do not process messages until one mode is selected.",
-        "logo": "./assets/icon.svg",
-        "composerIcon": "./assets/icon.svg"
+        "logo": "./assets/plugin-icon.png",
+        "composerIcon": "./assets/plugin-icon.png"
       }
     }
   }

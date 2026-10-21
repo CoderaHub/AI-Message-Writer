@@ -8,9 +8,9 @@
 
 | الملف | الغرض |
 | --- | --- |
-| `AI-Message-Writer-ChatGPT-v2.0.2.zip` | حزمة Plugin لـChatGPT، وتضم manifest والأيقونة والمهارة والمراجع والإعدادات والأمثلة والقوالب. |
-| `AI-Message-Writer-Claude-Code-v2.0.2.zip` | حزمة مهارة مساحة عمل Claude Code في `.claude/skills/message-writer/`. |
-| `AI-Message-Writer-Antigravity-v2.0.2.zip` | حزمة مهارة مساحة عمل Antigravity في `.agents/skills/message-writer/`. |
+| `AI-Message-Writer-ChatGPT-v2.0.3.zip` | حزمة Plugin لـChatGPT، وتضم manifest والأيقونة والمهارة والمراجع والإعدادات والأمثلة والقوالب. |
+| `AI-Message-Writer-Claude-Code-v2.0.3.zip` | حزمة مهارة مساحة عمل Claude Code في `.claude/skills/message-writer/`. |
+| `AI-Message-Writer-Antigravity-v2.0.3.zip` | حزمة مهارة مساحة عمل Antigravity في `.agents/skills/message-writer/`. |
 | `SHA256SUMS.txt` | قيم SHA-256 للحزم الثلاث. |
 | `BUILD-MANIFEST.json` | تفاصيل البناء المحلي ونطاق التحقق البنيوي؛ ليس حزمة توزيع. |
 
@@ -72,21 +72,21 @@ python --version
 7. يمكنك إعادة حساب بصمة إحدى الحزم ومقارنتها بالسطر الموافق لاسمها في `SHA256SUMS.txt`:
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath .\dist\AI-Message-Writer-ChatGPT-v2.0.2.zip
+   Get-FileHash -Algorithm SHA256 -LiteralPath .\dist\AI-Message-Writer-ChatGPT-v2.0.3.zip
    ```
 
-يأتي رقم الإصدار في أسماء الملفات من `VERSION`. لا تغيّر اسم ZIP وحده لتمثيل إصدار مختلف. لإعداد إصدار Patch لاحق، حدّث رقم الإصدار في الملفات المرجعية والوثائق وسجل التغييرات وبيانات الإضافة وملاحظات الإصدار أولًا، ثم أعد بناء الحزم.
+يأتي رقم الإصدار في أسماء الملفات من `VERSION`. لا تغيّر اسم ZIP وحده لتمثيل إصدار مختلف. لإعداد إصدار Patch لاحق، حدّث رقم الإصدار في الملفات المرجعية والوثائق وسجل التغييرات وبيانات الإضافة أولًا، ثم أعد بناء الحزم. عند نشر Release، اكتب وصفه العام مباشرةً في GitHub، وأبقِ ملفات الملاحظات الداخلية الخاصة خارج المستودع ومرفقات الإصدار.
 
 ## تثبيت الحزمة المناسبة
 
 ### إضافة ChatGPT
 
-استخدم `AI-Message-Writer-ChatGPT-v2.0.2.zip` فقط عبر مسار تثبيت أو استيراد Plugins في ChatGPT يدعم صيغة الحزمة. تختلف خيارات الاستيراد حسب الحساب والعميل؛ وضع ZIP في محادثة عادية لا يثبت الإضافة. بعد التثبيت أو التحديث، فعّل AI Message Writer صراحةً. يبدأ الاستخدام باختيار لغة التعليمات ولغة الإخراج، ثم اختيار وظيفة، ثم تفعيل وضع الكتابة. إذا لم تعرض المنصة عناصر تفاعلية، استخدم الاختيارات النصية.
+استخدم `AI-Message-Writer-ChatGPT-v2.0.3.zip` فقط عبر مسار تثبيت أو استيراد Plugins في ChatGPT يدعم صيغة الحزمة. تختلف خيارات الاستيراد حسب الحساب والعميل؛ وضع ZIP في محادثة عادية لا يثبت الإضافة. بعد التثبيت أو التحديث، فعّل AI Message Writer صراحةً. يبدأ الاستخدام باختيار لغة التعليمات ولغة الإخراج، ثم اختيار وظيفة، ثم تفعيل وضع الكتابة. إذا لم تعرض المنصة عناصر تفاعلية، استخدم الاختيارات النصية.
 
 لفحص محتويات الحزمة قبل استيرادها:
 
 ```powershell
-Expand-Archive -LiteralPath .\dist\AI-Message-Writer-ChatGPT-v2.0.2.zip -DestinationPath .\dist\inspect-chatgpt
+Expand-Archive -LiteralPath .\dist\AI-Message-Writer-ChatGPT-v2.0.3.zip -DestinationPath .\dist\inspect-chatgpt
 Get-ChildItem -LiteralPath .\dist\inspect-chatgpt -Recurse -File
 ```
 
@@ -94,7 +94,7 @@ Get-ChildItem -LiteralPath .\dist\inspect-chatgpt -Recurse -File
 
 ### مهارة Claude Code
 
-فك `AI-Message-Writer-Claude-Code-v2.0.2.zip` داخل المجلد الأساسي للمشروع الذي تستخدم فيه Claude Code. يحتوي الأرشيف على المهارة في المسار:
+فك `AI-Message-Writer-Claude-Code-v2.0.3.zip` داخل المجلد الأساسي للمشروع الذي تستخدم فيه Claude Code. يحتوي الأرشيف على المهارة في المسار:
 
 ```text
 .claude/skills/message-writer/SKILL.md
@@ -103,7 +103,7 @@ Get-ChildItem -LiteralPath .\dist\inspect-chatgpt -Recurse -File
 من جذر المشروع، نفّذ في PowerShell:
 
 ```powershell
-Expand-Archive -LiteralPath 'C:\path\to\AI-Message-Writer-Claude-Code-v2.0.2.zip' -DestinationPath .
+Expand-Archive -LiteralPath 'C:\path\to\AI-Message-Writer-Claude-Code-v2.0.3.zip' -DestinationPath .
 Test-Path .\.claude\skills\message-writer\SKILL.md
 ```
 
@@ -111,7 +111,7 @@ Test-Path .\.claude\skills\message-writer\SKILL.md
 
 ### مهارة Google Antigravity
 
-فك `AI-Message-Writer-Antigravity-v2.0.2.zip` داخل المجلد الأساسي لمساحة عمل Antigravity. يحتوي الأرشيف على المهارة في المسار:
+فك `AI-Message-Writer-Antigravity-v2.0.3.zip` داخل المجلد الأساسي لمساحة عمل Antigravity. يحتوي الأرشيف على المهارة في المسار:
 
 ```text
 .agents/skills/message-writer/SKILL.md
@@ -120,7 +120,7 @@ Test-Path .\.claude\skills\message-writer\SKILL.md
 من جذر مساحة العمل، نفّذ في PowerShell:
 
 ```powershell
-Expand-Archive -LiteralPath 'C:\path\to\AI-Message-Writer-Antigravity-v2.0.2.zip' -DestinationPath .
+Expand-Archive -LiteralPath 'C:\path\to\AI-Message-Writer-Antigravity-v2.0.3.zip' -DestinationPath .
 Test-Path .\.agents\skills\message-writer\SKILL.md
 ```
 
@@ -138,13 +138,13 @@ gh auth login
 من جذر المستودع، أنشئ إصدارًا وارفق ملفات ZIP الثلاثة وchecksums:
 
 ```powershell
-gh release create v2.0.2 `
-  .\dist\AI-Message-Writer-ChatGPT-v2.0.2.zip `
-  .\dist\AI-Message-Writer-Claude-Code-v2.0.2.zip `
-  .\dist\AI-Message-Writer-Antigravity-v2.0.2.zip `
+gh release create v2.0.3 `
+  .\dist\AI-Message-Writer-ChatGPT-v2.0.3.zip `
+  .\dist\AI-Message-Writer-Claude-Code-v2.0.3.zip `
+  .\dist\AI-Message-Writer-Antigravity-v2.0.3.zip `
   .\dist\SHA256SUMS.txt `
-  --title 'AI Message Writer v2.0.2' `
-  --notes-file .\RELEASE-NOTES-v2.0.2.md `
+  --title 'AI Message Writer v2.0.3' `
+  --generate-notes `
   --target main
 ```
 

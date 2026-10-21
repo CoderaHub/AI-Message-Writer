@@ -31,7 +31,7 @@ def build(platform):
         if platform=='ChatGPT':
             base='ai-message-writer'
             add_file(z,ROOT/'plugin.json',base+'/plugin.json')
-            add_file(z,ROOT/'assets/icon.svg',base+'/assets/icon.svg')
+            add_file(z,ROOT/'assets/plugin-icon.png',base+'/assets/plugin-icon.png')
             add_skill(z,base+'/skills/message-writer')
         elif platform=='Claude-Code':
             # Claude Code automatically discovers workspace skills under .claude/skills.
@@ -62,7 +62,8 @@ def build(platform):
             assert data['version']==VERSION
             assert data['name']=='ai-message-writer'
             assert data['extensions']['com.openai']['interface']['websiteURL']=='https://github.com/Abdulrahman3M/AI-Message-Writer'
-            assert 'ai-message-writer/assets/icon.svg' in names
+            assert 'ai-message-writer/assets/plugin-icon.png' in names
+            assert 'ai-message-writer/skills/message-writer/assets/icon.png' in names
         if platform=='Claude-Code':assert sk=='.claude/skills/message-writer/SKILL.md'
         if platform=='Antigravity':assert sk=='.agents/skills/message-writer/SKILL.md'
         assert any(x.endswith('/config/functions.json') for x in names)

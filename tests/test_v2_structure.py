@@ -57,11 +57,19 @@ class ModeAndLanguageRules(unittest.TestCase):
     def test_version_synced(self):
         v=(R/'VERSION').read_text().strip()
         m=json.loads((R/'plugin.json').read_text())
-        self.assertEqual('2.0.2',v)
+        self.assertEqual('2.0.3',v)
         self.assertEqual(v,m['version'])
         self.assertEqual('https://github.com/Abdulrahman3M/AI-Message-Writer',m['homepage'])
         self.assertEqual(m['homepage'],m['repository'])
         self.assertEqual(m['homepage'],m['extensions']['com.openai']['interface']['websiteURL'])
+        interface=m['extensions']['com.openai']['interface']
+        self.assertEqual('./assets/plugin-icon.png',interface['logo'])
+        self.assertEqual(interface['logo'],interface['composerIcon'])
+        agent_meta=(R/'skills/message-writer/agents/openai.yaml').read_text()
+        self.assertIn('icon_small: "./assets/icon.png"',agent_meta)
+        self.assertIn('icon_large: "./assets/icon.png"',agent_meta)
+        self.assertTrue((R/'assets/plugin-icon.png').is_file())
+        self.assertTrue((R/'skills/message-writer/assets/icon.png').is_file())
         self.assertIn('PowerShell', (R/'README.md').read_text())
         self.assertTrue((R/'docs/packaging-and-installation.md').is_file())
         self.assertTrue((R/'docs/ar/packaging-and-installation.md').is_file())
@@ -74,5 +82,13 @@ class ModeAndLanguageRules(unittest.TestCase):
 
     def test_archive_construction(self):
         self.assertEqual(3,len(build_all()))
+
+    def test_plugin_icons_are_packaged(self):
+        import zipfile
+        archive=R/'dist'/f'AI-Message-Writer-ChatGPT-v{(R/"VERSION").read_text().strip()}.zip'
+        with zipfile.ZipFile(archive) as z:
+            names=set(z.namelist())
+            self.assertIn('ai-message-writer/assets/plugin-icon.png',names)
+            self.assertIn('ai-message-writer/skills/message-writer/assets/icon.png',names)
 
 if __name__=='__main__':unittest.main()

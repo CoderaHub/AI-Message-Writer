@@ -1,9 +1,11 @@
 # AI Message Writer — English Guide
 
-> Version 2.0.2 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.3 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer helps you rewrite dictated or typed messages naturally while preserving meaning and personal voice. Version 2.0.2 offers eleven explicitly selected functions for composing, replying, adapting and evaluating messages. It does not send them.
+AI Message Writer helps you rewrite dictated or typed messages naturally while preserving meaning and personal voice. Version 2.0.3 offers eleven explicitly selected functions for composing, replying, adapting and evaluating messages. It does not send them.
+
+The selected square icon is included for compatible OpenAI plugin and skill interfaces. Other agent platforms control whether their skill pages display a custom icon.
 
 ## Eleven Functions
 

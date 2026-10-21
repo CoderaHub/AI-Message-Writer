@@ -2,10 +2,10 @@
   <img src="assets/official-project-image.png" alt="AI Message Writer official Aurora Dialogue artwork" width="100%" />
 </p>
 
-<h1 align="center">AI Message Writer v2.0.2</h1>
+<h1 align="center">AI Message Writer v2.0.3</h1>
 
 <p align="center">
-  <a href="VERSION"><img alt="Version" src="https://img.shields.io/badge/version-2.0.2-007acc" /></a>
+  <a href="VERSION"><img alt="Version" src="https://img.shields.io/badge/version-2.0.3-007acc" /></a>
   <a href="CHANGELOG.md"><img alt="Changelog" src="https://img.shields.io/badge/changelog-available-blue" /></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-All%20Rights%20Reserved-orange" /></a>
   <a href="docs/en/README.md"><img alt="Documentation" src="https://img.shields.io/badge/docs-10%20languages-0c9" /></a>
@@ -16,6 +16,8 @@
 AI Message Writer turns dictated or typed messages into clear, natural, ready-to-send writing while preserving the original meaning, facts, and personal voice. It can also prepare replies from the user's stated intent, compose text from notes, and offer focused writing and evaluation modes. **It never sends messages on your behalf.**
 
 **Official plugin website:** [AI Message Writer on GitHub](https://github.com/Abdulrahman3M/AI-Message-Writer)
+
+**Plugin icon:** The selected square icon is included for compatible OpenAI plugin and skill interfaces. Other agent platforms control whether their skill pages display a custom icon.
 
 ## Features — 11 Official Functions
 
@@ -53,21 +55,21 @@ Choose the matching distribution archive from [GitHub Releases](https://github.c
 
 ### ChatGPT (Plugin)
 
-1. Download the `AI-Message-Writer-ChatGPT-v2.0.2.zip` release asset when available.
+1. Download the `AI-Message-Writer-ChatGPT-v2.0.3.zip` release asset when available.
 2. In a **compatible** ChatGPT Plugins installation/upload flow, select that ZIP. Plugin upload and native interactive UI availability depend on the account, host and client; attaching a ZIP in a regular conversation does not install a plugin.
 3. Activate **AI Message Writer** in a conversation and choose the two languages, then one function.
 4. For updates, install the new version using your available plugin management flow. Existing sessions may need to be restarted for changed instructions.
 
 ### Claude Code (Workspace Skill)
 
-1. Download `AI-Message-Writer-Claude-Code-v2.0.2.zip` and extract it **into your project root**.
+1. Download `AI-Message-Writer-Claude-Code-v2.0.3.zip` and extract it **into your project root**.
 2. Confirm `.claude/skills/message-writer/SKILL.md` exists with its supporting references and configuration.
 3. Launch Claude Code in that project, then explicitly invoke `/message-writer` when supported by your installation. Follow Language Preferences → Choose a Function.
 4. To update, back up customizations and replace the installed skill directory with files from the newer ZIP.
 
 ### Google Antigravity (Workspace Skill)
 
-1. Download `AI-Message-Writer-Antigravity-v2.0.2.zip` and extract it **into your workspace root**.
+1. Download `AI-Message-Writer-Antigravity-v2.0.3.zip` and extract it **into your workspace root**.
 2. Confirm `.agents/skills/message-writer/SKILL.md` is present with the supporting files.
 3. Open Antigravity for that workspace and invoke `/message-writer` when supported. Follow the same three-stage flow.
 4. To update, replace the installed skill directory after backing up local customizations.

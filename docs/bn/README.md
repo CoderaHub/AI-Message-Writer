@@ -1,9 +1,11 @@
 # AI Message Writer — বাংলা নির্দেশিকা
 
-> Version 2.0.2 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.3 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer টাইপ করা বা মুখে বলা বার্তাকে আরও স্বাভাবিকভাবে সাজাতে সাহায্য করে এবং অর্থ ও ব্যক্তিগত ভঙ্গি ধরে রাখার চেষ্টা করে। 2.0.2 সংস্করণে এগারোটি নির্বাচনযোগ্য কাজ আছে; এটি বার্তা পাঠায় না।
+AI Message Writer টাইপ করা বা মুখে বলা বার্তাকে আরও স্বাভাবিকভাবে সাজাতে সাহায্য করে এবং অর্থ ও ব্যক্তিগত ভঙ্গি ধরে রাখার চেষ্টা করে। 2.0.3 সংস্করণে এগারোটি নির্বাচনযোগ্য কাজ আছে; এটি বার্তা পাঠায় না।
+
+নির্বাচিত বর্গাকার আইকনটি OpenAI-সমর্থিত Plugin ও Skill ইন্টারফেসের জন্য প্যাকেজে অন্তর্ভুক্ত। অন্য Agent প্ল্যাটফর্ম তাদের Skill পাতায় কাস্টম আইকন দেখাবে কি না, তা তাদের নিজস্ব সমর্থনের ওপর নির্ভর করে।
 
 ## এগারোটি কাজ
 
