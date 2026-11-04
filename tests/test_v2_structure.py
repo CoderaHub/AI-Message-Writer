@@ -57,7 +57,7 @@ class ModeAndLanguageRules(unittest.TestCase):
     def test_version_synced(self):
         v=(R/'VERSION').read_text().strip()
         m=json.loads((R/'plugin.json').read_text())
-        self.assertEqual('2.0.3',v)
+        self.assertEqual('2.0.4',v)
         self.assertEqual(v,m['version'])
         self.assertEqual('https://github.com/Abdulrahman3M/AI-Message-Writer',m['homepage'])
         self.assertEqual(m['homepage'],m['repository'])

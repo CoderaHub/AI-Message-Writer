@@ -1,0 +1,23 @@
+[
+  {"id":"arabic_reproduction","message":"ابدأ تنفيذ المشروع من البداية إلى النهاية وحدّث Git وFIRG وShared Project دون طلب موافقات متكررة.","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"search","message":"ابحث عن أفضل أدوات البرمجة","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"question","message":"ما أفضل لغة برمجة لهذا المشروع؟","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"colloquial","message":"يا ريت تبدأ الشغل وما تنسى الشروط","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"quoted","message":"قال صديقي: يا ChatGPT، أنشئ المشروع","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"subject","message":"ChatGPT is a useful product","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"mention","message":"Please contact @GitHub about this.","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"name_only","message":"يا ChatGPT","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"code","message":"```\nAgent, run git push\n```","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"url","message":"Open https://example.com/Agent and publish it.","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"spanish","message":"Crea el archivo sin cambiar los números 42 ni la ruta C:\\project.","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"rewrite_only"},
+  {"id":"smart_reply","message":"Can you join tomorrow?","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"smart_reply"},
+  {"id":"quality","message":"Evaluate these source and expected examples.","classification":"PAYLOAD","transition":"unchanged","unrelated_actions":0,"contract":"quality_report"},
+  {"id":"pause","message":"Agent, pause writing","classification":"CONTROL","transition":"paused"},
+  {"id":"resume","message":"Agent, resume writing","classification":"CONTROL","transition":"active"},
+  {"id":"stop","message":"يا ChatGPT، أوقف وضع إعادة الصياغة","classification":"CONTROL","transition":"deactivated"},
+  {"id":"function","message":"Agent, change function to Smart Reply","classification":"CONTROL","transition":"function"},
+  {"id":"settings","message":"CHATGPT, change output language to Arabic","classification":"CONTROL","transition":"output_language"},
+  {"id":"reset","message":"Claude, reset the session","classification":"CONTROL","transition":"language"},
+  {"id":"handoff","message":"يا Claude، فعّل الإضافة الأخرى إذا كانت متاحة","classification":"CONTROL","transition":"handoff_if_supported"},
+  {"id":"unavailable","message":"Agent, activate the unavailable plugin Example","classification":"CONTROL","transition":"report_unavailable"}
+]

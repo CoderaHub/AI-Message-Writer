@@ -8,9 +8,9 @@ Run the packaging script from the repository root. It reads the version from `VE
 
 | File | Purpose |
 | --- | --- |
-| `AI-Message-Writer-ChatGPT-v2.0.3.zip` | ChatGPT plugin package: manifest, icon, skill, references, configuration, examples, and templates. |
-| `AI-Message-Writer-Claude-Code-v2.0.3.zip` | Claude Code workspace skill package under `.claude/skills/message-writer/`. |
-| `AI-Message-Writer-Antigravity-v2.0.3.zip` | Antigravity workspace skill package under `.agents/skills/message-writer/`. |
+| `AI-Message-Writer-ChatGPT-v2.0.4.zip` | ChatGPT plugin package: manifest, icon, skill, references, configuration, examples, and templates. |
+| `AI-Message-Writer-Claude-Code-v2.0.4.zip` | Claude Code workspace skill package under `.claude/skills/message-writer/`. |
+| `AI-Message-Writer-Antigravity-v2.0.4.zip` | Antigravity workspace skill package under `.agents/skills/message-writer/`. |
 | `SHA256SUMS.txt` | SHA-256 checksums for the three distribution ZIPs. |
 | `BUILD-MANIFEST.json` | Local build details and the scope of structural validation. It is not a distribution package. |
 
@@ -72,7 +72,7 @@ If PowerShell says that `python` cannot be found, install Python and enable its 
 7. Optionally recompute a ZIP's checksum in PowerShell. Compare the `Hash` value with the line for the same filename in `SHA256SUMS.txt`:
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath .\dist\AI-Message-Writer-ChatGPT-v2.0.3.zip
+   Get-FileHash -Algorithm SHA256 -LiteralPath .\dist\AI-Message-Writer-ChatGPT-v2.0.4.zip
    ```
 
 The version in all generated filenames comes from `VERSION`; do not rename only the ZIP files to represent a different version. To prepare a later patch release, update and synchronize the project version, documentation, changelog, and plugin manifest first, then rebuild the packages. If you publish a Release, write its public description in GitHub; keep private working-note files out of the repository and release assets.
@@ -81,12 +81,12 @@ The version in all generated filenames comes from `VERSION`; do not rename only 
 
 ### ChatGPT plugin package
 
-Use `AI-Message-Writer-ChatGPT-v2.0.3.zip` only in a ChatGPT plugin or plugin-import flow that supports installing this package format. Available import methods vary by account and client; placing the ZIP in a normal chat does not install it. After installation or update, explicitly activate AI Message Writer. The expected setup order is Language Preferences, then Choose a Function, then Active Writing Mode. If the client does not expose interactive controls, follow the staged text choices.
+Use `AI-Message-Writer-ChatGPT-v2.0.4.zip` only in a ChatGPT plugin or plugin-import flow that supports installing this package format. Available import methods vary by account and client; placing the ZIP in a normal chat does not install it. After installation or update, explicitly activate AI Message Writer. The expected setup order is Language Preferences, then Choose a Function, then Active Writing Mode. If the client does not expose interactive controls, follow the staged text choices.
 
 To inspect the package before importing it, list its contents in PowerShell:
 
 ```powershell
-Expand-Archive -LiteralPath .\dist\AI-Message-Writer-ChatGPT-v2.0.3.zip -DestinationPath .\dist\inspect-chatgpt
+Expand-Archive -LiteralPath .\dist\AI-Message-Writer-ChatGPT-v2.0.4.zip -DestinationPath .\dist\inspect-chatgpt
 Get-ChildItem -LiteralPath .\dist\inspect-chatgpt -Recurse -File
 ```
 
@@ -94,7 +94,7 @@ The package contains a `plugin.json` with an `extensions.com.openai.interface.we
 
 ### Claude Code workspace skill
 
-Extract `AI-Message-Writer-Claude-Code-v2.0.3.zip` into the root of the project where you use Claude Code. The archive places the skill at:
+Extract `AI-Message-Writer-Claude-Code-v2.0.4.zip` into the root of the project where you use Claude Code. The archive places the skill at:
 
 ```text
 .claude/skills/message-writer/SKILL.md
@@ -103,7 +103,7 @@ Extract `AI-Message-Writer-Claude-Code-v2.0.3.zip` into the root of the project 
 In PowerShell, from that project root:
 
 ```powershell
-Expand-Archive -LiteralPath 'C:\path\to\AI-Message-Writer-Claude-Code-v2.0.3.zip' -DestinationPath .
+Expand-Archive -LiteralPath 'C:\path\to\AI-Message-Writer-Claude-Code-v2.0.4.zip' -DestinationPath .
 Test-Path .\.claude\skills\message-writer\SKILL.md
 ```
 
@@ -111,7 +111,7 @@ Open Claude Code in that project and invoke `/message-writer` when skills are su
 
 ### Google Antigravity workspace skill
 
-Extract `AI-Message-Writer-Antigravity-v2.0.3.zip` into the root of the Antigravity workspace. The archive places the skill at:
+Extract `AI-Message-Writer-Antigravity-v2.0.4.zip` into the root of the Antigravity workspace. The archive places the skill at:
 
 ```text
 .agents/skills/message-writer/SKILL.md
@@ -120,7 +120,7 @@ Extract `AI-Message-Writer-Antigravity-v2.0.3.zip` into the root of the Antigrav
 In PowerShell, from that workspace root:
 
 ```powershell
-Expand-Archive -LiteralPath 'C:\path\to\AI-Message-Writer-Antigravity-v2.0.3.zip' -DestinationPath .
+Expand-Archive -LiteralPath 'C:\path\to\AI-Message-Writer-Antigravity-v2.0.4.zip' -DestinationPath .
 Test-Path .\.agents\skills\message-writer\SKILL.md
 ```
 
@@ -138,12 +138,12 @@ gh auth login
 From the repository root, create a release and attach the three ZIPs plus checksums:
 
 ```powershell
-gh release create v2.0.3 `
-  .\dist\AI-Message-Writer-ChatGPT-v2.0.3.zip `
-  .\dist\AI-Message-Writer-Claude-Code-v2.0.3.zip `
-  .\dist\AI-Message-Writer-Antigravity-v2.0.3.zip `
+gh release create v2.0.4 `
+  .\dist\AI-Message-Writer-ChatGPT-v2.0.4.zip `
+  .\dist\AI-Message-Writer-Claude-Code-v2.0.4.zip `
+  .\dist\AI-Message-Writer-Antigravity-v2.0.4.zip `
   .\dist\SHA256SUMS.txt `
-  --title 'AI Message Writer v2.0.3' `
+  --title 'AI Message Writer v2.0.4' `
   --generate-notes `
   --target main
 ```

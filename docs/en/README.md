@@ -1,9 +1,9 @@
 # AI Message Writer — English Guide
 
-> Version 2.0.3 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.4 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer helps you rewrite dictated or typed messages naturally while preserving meaning and personal voice. Version 2.0.3 offers eleven explicitly selected functions for composing, replying, adapting and evaluating messages. It does not send them.
+AI Message Writer helps you rewrite dictated or typed messages naturally while preserving meaning and personal voice. Version 2.0.4 offers eleven explicitly selected functions for composing, replying, adapting and evaluating messages. It does not send them.
 
 The selected square icon is included for compatible OpenAI plugin and skill interfaces. Other agent platforms control whether their skill pages display a custom icon.
 
@@ -103,3 +103,5 @@ To build the platform ZIPs from a local Windows copy using PowerShell, follow th
 
 Preserving meaning is a design requirement, not a guarantee of perfect translation. The Automated Quality Tests mode reports only tests actually executed and distinguishes structural validation from expert linguistic review. Writing samples are optional and are not automatically persisted. License terms are in LICENSE.
 
+
+Ordinary requests in an active session are writing material, not actions. Address the agent directly with a clear instruction to pause, change settings, or request a supported plugin handoff. Continuity depends on host context and does not extend to other chats.

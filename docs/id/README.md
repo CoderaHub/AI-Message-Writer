@@ -1,9 +1,9 @@
 # AI Message Writer — Panduan Bahasa Indonesia
 
-> Version 2.0.3 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.4 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer membantu memperhalus pesan yang diketik atau didiktekan sambil menjaga makna serta gaya pribadi. Versi 2.0.3 memiliki sebelas fungsi yang dipilih secara eksplisit; alat ini tidak mengirim pesan.
+AI Message Writer membantu memperhalus pesan yang diketik atau didiktekan sambil menjaga makna serta gaya pribadi. Versi 2.0.4 memiliki sebelas fungsi yang dipilih secara eksplisit; alat ini tidak mengirim pesan.
 
 Ikon persegi yang dipilih disertakan untuk antarmuka plugin dan skill OpenAI yang kompatibel. Platform agen lain menentukan sendiri apakah halaman skill mereka menampilkan ikon khusus.
 
@@ -103,3 +103,5 @@ Untuk membuat ZIP setiap platform melalui PowerShell dari salinan lokal Windows,
 
 Kesetiaan makna adalah tujuan, bukan jaminan terjemahan sempurna. Hanya tes yang benar-benar dijalankan boleh dinyatakan lulus. Sampel gaya penulisan bersifat opsional. Lihat LICENSE.
 
+
+Dalam sesi aktif, permintaan biasa adalah bahan tulisan, bukan perintah tindakan. Sapa agen secara langsung untuk menjeda, mengubah pengaturan, atau meminta perpindahan ke plugin yang didukung. Kelanjutan sesi bergantung pada konteks host dan tidak berlaku di chat lain.

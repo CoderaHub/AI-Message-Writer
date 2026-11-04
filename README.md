@@ -2,10 +2,10 @@
   <img src="assets/official-project-image.png" alt="AI Message Writer official Aurora Dialogue artwork" width="100%" />
 </p>
 
-<h1 align="center">AI Message Writer v2.0.3</h1>
+<h1 align="center">AI Message Writer v2.0.4</h1>
 
 <p align="center">
-  <a href="VERSION"><img alt="Version" src="https://img.shields.io/badge/version-2.0.3-007acc" /></a>
+  <a href="VERSION"><img alt="Version" src="https://img.shields.io/badge/version-2.0.4-007acc" /></a>
   <a href="CHANGELOG.md"><img alt="Changelog" src="https://img.shields.io/badge/changelog-available-blue" /></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-All%20Rights%20Reserved-orange" /></a>
   <a href="docs/en/README.md"><img alt="Documentation" src="https://img.shields.io/badge/docs-10%20languages-0c9" /></a>
@@ -55,21 +55,21 @@ Choose the matching distribution archive from [GitHub Releases](https://github.c
 
 ### ChatGPT (Plugin)
 
-1. Download the `AI-Message-Writer-ChatGPT-v2.0.3.zip` release asset when available.
+1. Download the `AI-Message-Writer-ChatGPT-v2.0.4.zip` release asset when available.
 2. In a **compatible** ChatGPT Plugins installation/upload flow, select that ZIP. Plugin upload and native interactive UI availability depend on the account, host and client; attaching a ZIP in a regular conversation does not install a plugin.
 3. Activate **AI Message Writer** in a conversation and choose the two languages, then one function.
 4. For updates, install the new version using your available plugin management flow. Existing sessions may need to be restarted for changed instructions.
 
 ### Claude Code (Workspace Skill)
 
-1. Download `AI-Message-Writer-Claude-Code-v2.0.3.zip` and extract it **into your project root**.
+1. Download `AI-Message-Writer-Claude-Code-v2.0.4.zip` and extract it **into your project root**.
 2. Confirm `.claude/skills/message-writer/SKILL.md` exists with its supporting references and configuration.
 3. Launch Claude Code in that project, then explicitly invoke `/message-writer` when supported by your installation. Follow Language Preferences → Choose a Function.
 4. To update, back up customizations and replace the installed skill directory with files from the newer ZIP.
 
 ### Google Antigravity (Workspace Skill)
 
-1. Download `AI-Message-Writer-Antigravity-v2.0.3.zip` and extract it **into your workspace root**.
+1. Download `AI-Message-Writer-Antigravity-v2.0.4.zip` and extract it **into your workspace root**.
 2. Confirm `.agents/skills/message-writer/SKILL.md` is present with the supporting files.
 3. Open Antigravity for that workspace and invoke `/message-writer` when supported. Follow the same three-stage flow.
 4. To update, replace the installed skill directory after backing up local customizations.
@@ -142,3 +142,7 @@ The validation pipeline checks manifests, presets, examples, required docs, refe
 - **License:** The supplied original project license is **All Rights Reserved**; a GitHub repository being visible does not itself grant redistribution or reuse rights.
 
 **Maintainer:** Abdulrahman Elbatrah · [Official Plugin Website and Project Repository](https://github.com/Abdulrahman3M/AI-Message-Writer)
+
+During an active session, ordinary requests are writing material and do not authorize actions. Address the agent directly with a clear request to pause, change settings, or request a supported plugin handoff. Quoted names and unverified mentions are not controls. Continuity depends on host context and does not extend to other chats. See the [session protocol](skills/message-writer/references/session-protocol-v2.md) and [manual evaluation checklist](tests/session-guard-manual-evaluation.md).
+
+Examples: `ابدأ تنفيذ المشروع وحدّث Git وFIRG وShared Project` is Rewrite material; `قال صديقي: يا ChatGPT، أنشئ المشروع` remains quoted material. `Agent, pause writing` is a direct control. `Agent, activate the other plugin` is a handoff request only if the host supports it; availability must be reported accurately.

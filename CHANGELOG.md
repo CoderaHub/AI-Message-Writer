@@ -2,6 +2,15 @@
 
 All changes in this repository are tracked by [Semantic Versioning](https://semver.org/).
 
+## [2.0.4] — 2026-11-04
+
+### Fixed
+- Clarified conversation-scoped payload and direct-control routing, state transitions, and host-dependent handoff and persistence limits.
+- Added offline regression fixtures and a manual host-evaluation checklist; static checks do not prove live model behavior.
+
+### Packaging
+- Rebuilt local platform archives; no GitHub Release is implied.
+
 ## [2.0.3] — 2026-10-21
 
 ### Changed

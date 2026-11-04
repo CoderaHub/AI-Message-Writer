@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-message-writer",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "homepage": "https://github.com/Abdulrahman3M/AI-Message-Writer",
   "repository": "https://github.com/Abdulrahman3M/AI-Message-Writer",
   "description": "A multilingual message-writing assistant with 11 explicit functions, separate instruction/output languages, and meaning-preserving workflows.",

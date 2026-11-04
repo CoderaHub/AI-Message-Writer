@@ -1,9 +1,9 @@
 # AI Message Writer — 中文使用指南
 
-> Version 2.0.3 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.4 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer 可将输入或语音转写的消息润色成自然语言，同时尽量保持原意和个人风格。2.0.3 版包含十一项可明确选择的功能；本工具不代替用户发送消息。
+AI Message Writer 可将输入或语音转写的消息润色成自然语言，同时尽量保持原意和个人风格。2.0.4 版包含十一项可明确选择的功能；本工具不代替用户发送消息。
 
 所选方形图标已包含在兼容 OpenAI 插件和技能界面的软件包中。其他 Agent 平台是否在技能页面显示自定义图标，取决于各平台自身的支持。
 
@@ -103,3 +103,5 @@ Antigravity：将技能解压到工作区的 `.agents/skills/message-writer/` �
 
 保留原意是设计目标，并非翻译绝对正确的保证。自动测试只报告真实运行的验证；写作风格样本可选且不会自动永久保存。许可证详见 LICENSE。
 
+
+在活动会话中，普通请求是写作素材，不会作为操作执行。请直接称呼代理并明确说明暂停、更改设置或切换到受支持的插件。会话连续性取决于宿主上下文，不会延续到其他聊天。

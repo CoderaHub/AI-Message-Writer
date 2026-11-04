@@ -1,9 +1,9 @@
 # AI Message Writer — Guia em Português
 
-> Version 2.0.3 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
+> Version 2.0.4 · [Main README](../../README.md) · [Releases](https://github.com/Abdulrahman3M/AI-Message-Writer/releases) · [License](../../LICENSE)
 
 
-AI Message Writer torna mensagens digitadas ou ditadas mais naturais sem perder o significado e a voz pessoal. A versão 2.0.3 tem onze funções selecionáveis; não envia mensagens.
+AI Message Writer torna mensagens digitadas ou ditadas mais naturais sem perder o significado e a voz pessoal. A versão 2.0.4 tem onze funções selecionáveis; não envia mensagens.
 
 O ícone quadrado escolhido está incluído para interfaces de plugins e skills compatíveis com a OpenAI. A exibição de um ícone personalizado nas páginas de skills de outras plataformas de agentes depende do suporte de cada plataforma.
 
@@ -103,3 +103,5 @@ Para criar os ZIPs de cada plataforma usando PowerShell a partir de uma cópia l
 
 A fidelidade ao significado é um objetivo, não garantia absoluta. Só testes realmente executados podem ser dados como aprovados. Exemplos de estilo são opcionais. Veja LICENSE.
 
+
+Em uma sessão ativa, pedidos comuns são material de escrita, não ações. Dirija-se diretamente ao agente para pausar, alterar configurações ou solicitar outro plugin compatível. A continuidade depende do contexto e não se estende a outras conversas.
