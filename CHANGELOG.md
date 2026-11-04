@@ -7,6 +7,7 @@ All changes in this repository are tracked by [Semantic Versioning](https://semv
 ### Fixed
 - Clarified conversation-scoped payload and direct-control routing, state transitions, and host-dependent handoff and persistence limits.
 - Added offline regression fixtures and a manual host-evaluation checklist; static checks do not prove live model behavior.
+- Aligned legacy control examples with the canonical host-confirmed control policy and kept Arabic guidance within its RTL container.
 
 ### Packaging
 - Rebuilt local platform archives; no GitHub Release is implied.

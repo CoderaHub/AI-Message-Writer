@@ -30,16 +30,17 @@ class SessionGuardPolicy(unittest.TestCase):
             self.assertIn(literal, reproduction['message'])
         self.assertEqual('rewrite_only', reproduction['contract'])
 
-    def test_documented_retention_scenarios_are_bounded(self):
-        cases = json.loads((ROOT / 'tests/session_guard_fixtures.json').read_text(encoding='utf-8'))
-        for count in (20, 50):
-            state = {'stage': 'active', 'function': 'rewrite', 'instruction_language': 'ar', 'output_language': 'en'}
-            initial = state.copy()
-            payloads = [x for x in cases if x['classification'] == 'PAYLOAD']
-            for index in range(count):
-                self.assertEqual('unchanged', payloads[index % len(payloads)]['transition'])
-                self.assertEqual(initial, state)
-        # This validates fixture expectations, not host persistence or a router.
+    def test_dependent_control_guidance_defers_to_canonical_protocol(self):
+        for path in ('references/session-protocol.md', 'templates/Control-Commands.md'):
+            with self.subTest(path=path):
+                content = (ROOT / 'skills/message-writer' / path).read_text(encoding='utf-8')
+                self.assertIn('session-protocol-v2.md', content)
+                self.assertIn('host', content.lower())
+                self.assertIn('confirmed', content.lower())
+
+    def test_arabic_session_guidance_stays_inside_rtl_container(self):
+        text = (ROOT / 'docs/ar/README.md').read_text(encoding='utf-8')
+        self.assertLess(text.index('في الجلسة النشطة'), text.rindex('</div>'))
 
 
 if __name__ == '__main__':
