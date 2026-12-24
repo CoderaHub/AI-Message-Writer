@@ -7,7 +7,7 @@
 <p align="center">
   <a href="VERSION"><img alt="Version" src="https://img.shields.io/badge/version-2.0.4-007acc" /></a>
   <a href="CHANGELOG.md"><img alt="Changelog" src="https://img.shields.io/badge/changelog-available-blue" /></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-All%20Rights%20Reserved-orange" /></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue" /></a>
   <a href="docs/en/README.md"><img alt="Documentation" src="https://img.shields.io/badge/docs-10%20languages-0c9" /></a>
   <a href="docs/en/README.md#installation"><img alt="Platform bundles" src="https://img.shields.io/badge/bundles-ChatGPT%20%7C%20Claude%20Code%20%7C%20Antigravity-425" /></a>
   <a href="https://github.com/Abdulrahman3M/AI-Message-Writer/releases"><img alt="GitHub Releases" src="https://img.shields.io/badge/releases-check%20GitHub-grey" /></a>
@@ -139,7 +139,7 @@ The validation pipeline checks manifests, presets, examples, required docs, refe
 - **Feature Availability:** Native UI, voice input, and installation flows depend on the host. Plain-text staged setup works as the fallback.
 - **Privacy:** Optional writing samples are conversation context, not a separately stored personal-style database. Do not paste confidential content unnecessarily.
 - **Messaging:** The skill does not access, read or send WhatsApp, Telegram, Email or LinkedIn messages automatically.
-- **License:** The supplied original project license is **All Rights Reserved**; a GitHub repository being visible does not itself grant redistribution or reuse rights.
+- **License:** [MIT](LICENSE). Keep the copyright and permission notices in copies and substantial portions. Third-party trademarks remain with their owners.
 
 **Maintainer:** Abdulrahman Elbatrah · [Official Plugin Website and Project Repository](https://github.com/Abdulrahman3M/AI-Message-Writer)
 
